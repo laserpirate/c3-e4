@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>PlotStand · C3-E4</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* plotstand page: same ground, type and sizes as the C3-E4 home. Labels 16 px (12 pt), titles 19 px (14 pt). Images only. */
+:root{--bg:#07090e;--panel:#10131c;--ink:#dddee4;--mute:#8b8ba3;--line:#2c3150;--acc:#9fc8f0;--acc2:#e6deff;color-scheme:dark;
+ --sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 var(--sans);margin:0;padding:0 16px 32px}
+header{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 0 8px}
+h1{font:500 19px var(--sans);margin:0}
+h2{font:500 19px var(--sans);margin:28px 0 10px;border-bottom:1px solid var(--line);padding-bottom:4px}
+header .sub{color:var(--mute);font:16px var(--mono)}
+header a,a{color:var(--acc);font:16px var(--mono)}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+nav.jump a{border:1px solid var(--line);border-radius:0;padding:5px 10px;text-decoration:none;background:var(--panel)}
+nav.jump a:hover{border-color:var(--ink)}
+ul.types{list-style:none;margin:14px 0 0;padding:0;font:16px/1.6 var(--mono)}
+ul.types b{font-weight:500;color:var(--acc2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(520px,1fr));gap:16px}
+figure{margin:0;border:1px solid var(--line);background:var(--panel);padding:8px}
+figure img{display:block;width:100%;height:auto;background:#fff}
+figcaption{font:16px var(--mono);color:var(--mute);margin-top:6px}
+figure.tall img{max-width:900px}
+@media (max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>PlotStand</h1><span class="sub">C3-E4</span><a href="../">C3-E4 home</a></header>
+<ul class="types">
+<li><b>pStand-A</b>: one slot, one sheet (v04, v05).</li>
+<li><b>pStand-B-trio</b>: three slots, back, middle and front, on one base (v08).</li>
+<li><b>pStand-C-LED</b>: planned.</li>
+</ul>
+<nav class="jump"><a href="#cheat">Bed pairings</a><a href="#plates">Plates</a><a href="#parts">Parts</a><a href="#sets-b">pStand-B-trio v08 sets</a><a href="#sets-a">pStand-A sets</a></nav>
+
+<h2 id="cheat">Bed pairings</h2>
+<figure class="tall"><a href="img/pStand_bed-pairings_cheat-sheet.png"><img src="img/pStand_bed-pairings_cheat-sheet.png" alt="Bed pairings cheat sheet, pStand-B-trio v08 and pStand-A, four pages" loading="lazy"></a>
+<figcaption>pStand_bed-pairings_cheat-sheet.png</figcaption></figure>
+
+<h2 id="plates">Plates</h2>
+<div class="grid">
+<figure><a href="img/pStand-B-trio_v08_plates_contact.png"><img src="img/pStand-B-trio_v08_plates_contact.png" alt="pStand-B-trio v08 plates" loading="lazy"></a><figcaption>pStand-B-trio v08 · plates</figcaption></figure>
+<figure><a href="img/pStand-A_v05_plates_contact.png"><img src="img/pStand-A_v05_plates_contact.png" alt="pStand-A plates" loading="lazy"></a><figcaption>pStand-A · plates</figcaption></figure>
+</div>
+
+<h2 id="parts">Parts</h2>
+<div class="grid">
+<figure><a href="img/pStand_parts-diagram.png"><img src="img/pStand_parts-diagram.png" alt="pStand-B-trio v08 parts diagram" loading="lazy"></a><figcaption>pStand-B-trio v08 · parts</figcaption></figure>
+</div>
+
+<h2 id="sets-b">pStand-B-trio v08 sets</h2>
+<div class="grid">
+<figure><a href="img/pStand-B-trio_v08_piece1_contact.png"><img src="img/pStand-B-trio_v08_piece1_contact.png" alt="pStand-B-trio v08 set 1" loading="lazy"></a><figcaption>set 1 · 1:8000</figcaption></figure>
+<figure><a href="img/pStand-B-trio_v08_set2_contact.png"><img src="img/pStand-B-trio_v08_set2_contact.png" alt="pStand-B-trio v08 set 2" loading="lazy"></a><figcaption>set 2 · 1:4000</figcaption></figure>
+<figure><a href="img/pStand-B-trio_v08_set4_contact.png"><img src="img/pStand-B-trio_v08_set4_contact.png" alt="pStand-B-trio v08 set 4" loading="lazy"></a><figcaption>set 4 · 1:2000</figcaption></figure>
+</div>
+
+<h2 id="sets-a">pStand-A sets</h2>
+<div class="grid">
+<figure><a href="img/pStand-A_v05_set1_contact.png"><img src="img/pStand-A_v05_set1_contact.png" alt="pStand-A v05 set 1" loading="lazy"></a><figcaption>v05 · set 1 · 1:8000</figcaption></figure>
+<figure><a href="img/pStand-A_v05_set2_contact.png"><img src="img/pStand-A_v05_set2_contact.png" alt="pStand-A v05 set 2" loading="lazy"></a><figcaption>v05 · set 2 · 1:4000</figcaption></figure>
+<figure><a href="img/pStand-A_v04_set4_contact.png"><img src="img/pStand-A_v04_set4_contact.png" alt="pStand-A v04 set 4" loading="lazy"></a><figcaption>v04 · set 4 · 1:2000</figcaption></figure>
+<figure><a href="img/pStand-A_v05_shims_contact.png"><img src="img/pStand-A_v05_shims_contact.png" alt="pStand-A v05 shims" loading="lazy"></a><figcaption>v05 · shims</figcaption></figure>
+</div>
+</body>
+</html>
