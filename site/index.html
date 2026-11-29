@@ -6,43 +6,41 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "IBM Plex Sans",system-ui,sans-serif;display:flex;flex-direction:column}
-header{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:10px 16px;border-bottom:1px solid var(--line)}
-h1{font:500 19px "IBM Plex Sans",system-ui,sans-serif;margin:0}
-header .id{font:16px "IBM Plex Mono",monospace;color:var(--mute)}
-.wrap{flex:1 1 auto;display:flex;min-height:0}
-nav{flex:none;width:250px;border-right:1px solid var(--line);padding:12px 16px;display:flex;flex-direction:column;gap:6px;overflow-y:auto}
-nav a{color:var(--acc);font:16px "IBM Plex Mono",monospace;text-decoration:none;padding:4px 0}
-nav a.on{color:var(--acc2);border-left:3px solid var(--acc2);padding-left:8px;margin-left:-11px}
-nav a:hover{text-decoration:underline}
-nav .sep{border-top:1px solid var(--line);margin:10px 0 4px}
+body{margin:0;font:500 16px/1.4 var(--sans)}
+.c3-h1{margin:0;font:inherit}
+.wrap{display:flex;height:100vh;height:100dvh;min-height:0}
+nav.rail{flex:none;width:250px;border-right:1px solid var(--line);background:var(--panel);padding:12px 16px;display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+nav.rail a{font:500 16px var(--sans);text-decoration:none;padding:4px 0}
+nav.rail a:hover{text-decoration:underline}
+nav.rail .sep{border-top:1px solid var(--line);margin:10px 0 4px}
 main{flex:1 1 auto;display:flex;flex-direction:column;min-width:0}
-main .bar{display:flex;gap:16px;align-items:baseline;padding:6px 12px;border-bottom:1px solid var(--line)}
-main .bar h2{font:500 19px "IBM Plex Sans",system-ui,sans-serif;margin:0}
-main .bar a{color:var(--acc);font:16px "IBM Plex Mono",monospace}
+main .bar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;padding:6px 12px;border-bottom:1px solid var(--line);background:var(--panel)}
+main .bar h2{font:600 19px var(--sans);margin:0}
+main .bar a{font:500 16px var(--sans)}
 iframe{flex:1 1 auto;width:100%;border:0;background:var(--bg)}
-@media (max-width:900px){.wrap{flex-direction:column}nav{width:auto;border-right:0;border-bottom:1px solid var(--line)}iframe{min-height:90vh}}
+@media (max-width:900px){.wrap{flex-direction:column;height:auto}nav.rail{width:auto;border-right:0;border-bottom:1px solid var(--line)}iframe{min-height:90vh}}
 </style>
-<link rel="stylesheet" href="c3e4-palette_v01.css">
+<link rel="stylesheet" href="c3e4-palette_v03.css">
+<!-- c3e4 ui v03 -->
 </head>
 <body>
-<header><h1>Rivers are the Oldest Earth Songs</h1><span class="id">C3-E4</span></header>
+<div class="c3-top"><h1 class="c3-h1"><a class="c3-brand" href="index.html">Rivers are the Oldest Earth Songs</a></h1><span class="c3-id">C3-E4</span><details class="c3-sis"><summary>Sister sites</summary><nav class="c3-sis-list" aria-label="Sister sites"><a href="https://laserpirate.github.io/dfly/" rel="noopener">Episode 1</a><a href="https://laserpirate.github.io/c3-e2/" rel="noopener">Episode 2</a><a href="https://laserpirate.github.io/c3-e3/" rel="noopener">Episode 3</a><a href="https://laserpirate.github.io/kontrol/" rel="noopener">Kontrol</a><a href="https://laserpirate.github.io/kodamas/" rel="noopener">Kodama index</a><a href="https://laserpirate.github.io/kodama-biomes/" rel="noopener">Kodama biomes</a><a href="https://laserpirate.github.io/venation/" rel="noopener">Venation</a><a href="https://laserpirate.github.io/shanshui-av/" rel="noopener">Shan shui</a><a href="https://laserpirate.github.io/sonar/" rel="noopener">Sonar</a></nav></details></div>
+<div class="c3-reel tall"><canvas aria-hidden="true"></canvas><div class="c3-reel-ui"><button class="c3-cap" type="button" title="Next scene">&nbsp;</button><button class="c3-drift" type="button" aria-pressed="true" aria-label="Pause background drift">&#9208; drift</button></div></div>
 <div class="wrap">
-<nav>
-<a class="on" href="venation-landforms/">Venation landforms v01</a>
-<a href="plotstand/">PlotStand</a>
+<nav class="rail" aria-label="Sections">
+<a class="on" href="venation-landforms/index.html">Venation landforms v01</a>
+<a href="plotstand/index.html">PlotStand</a>
 <div class="sep"></div>
 <a href="https://laserpirate.github.io/c3-e3/" rel="noopener">C3-E3 site</a>
 <a href="https://laserpirate.github.io/venation/" rel="noopener">Venation lab</a>
 </nav>
 <main>
-<div class="bar"><h2>Venation landforms v01</h2><a href="venation-landforms/">open on its own page</a></div>
-<iframe src="venation-landforms/" title="Venation landforms v01"></iframe>
+<div class="bar"><h2>Venation landforms v01</h2><a href="venation-landforms/index.html">open on its own page</a></div>
+<iframe src="venation-landforms/index.html" title="Venation landforms v01"></iframe>
 </main>
 </div>
+<script src="c3e4-reel_v03.js"></script>
 </body>
 </html>

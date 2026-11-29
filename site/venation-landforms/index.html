@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="lib/vena-shell.css">
 <style>
 /* vena-kodama viewer v02: the Land page layout on the dark ground of the kodama drawings. Labels 16 px (12 pt), titles 19 px (14 pt). */
@@ -53,11 +52,16 @@ label.ck input{accent-color:var(--acc);width:18px;height:18px;flex:none;margin-t
 #cap .c1{font:19px/1.3 var(--mono);color:var(--ink)}#cap .c2{font:16px/1.3 var(--mono);color:var(--mute)}
 @media (max-width:1099.98px){.drawing{height:46vh;flex:none}}
 </style>
-<link rel="stylesheet" href="../c3e4-palette_v01.css">
+<link rel="stylesheet" href="../c3e4-palette_v03.css">
+<style>.c3-bleed{margin-left:-16px;margin-right:-16px}</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add('in-frame')</script>
+<!-- c3e4 ui v03 -->
 </head>
 <body>
 <div class="frame">
-<header><h1>Venation landforms v01</h1><span class="sub">C3-E4</span><a href="../">C3-E4 home</a></header>
+<div class="c3-top c3-bleed"><a class="c3-brand" href="../index.html">Rivers are the Oldest Earth Songs</a><span class="c3-id">C3-E4</span><details class="c3-sis"><summary>Sister sites</summary><nav class="c3-sis-list" aria-label="Sister sites"><a href="https://laserpirate.github.io/dfly/" rel="noopener">Episode 1</a><a href="https://laserpirate.github.io/c3-e2/" rel="noopener">Episode 2</a><a href="https://laserpirate.github.io/c3-e3/" rel="noopener">Episode 3</a><a href="https://laserpirate.github.io/kontrol/" rel="noopener">Kontrol</a><a href="https://laserpirate.github.io/kodamas/" rel="noopener">Kodama index</a><a href="https://laserpirate.github.io/kodama-biomes/" rel="noopener">Kodama biomes</a><a href="https://laserpirate.github.io/venation/" rel="noopener">Venation</a><a href="https://laserpirate.github.io/shanshui-av/" rel="noopener">Shan shui</a><a href="https://laserpirate.github.io/sonar/" rel="noopener">Sonar</a></nav></details></div>
+<div class="c3-reel c3-bleed"><canvas aria-hidden="true"></canvas><div class="c3-reel-ui"><button class="c3-cap" type="button" title="Next scene">&nbsp;</button><button class="c3-drift" type="button" aria-pressed="true" aria-label="Pause background drift">&#9208; drift</button></div></div>
+<header><h1>Venation landforms v01</h1><span class="sub">C3-E4</span><a href="../index.html">C3-E4 home</a></header>
 <div class="app">
  <div class="rail" id="rail"></div>
  <div class="stage">
@@ -81,5 +85,6 @@ label.ck input{accent-color:var(--acc);width:18px;height:18px;flex:none;margin-t
 <script src="data/C3-E4_vk_data_O7_v02.js"></script>
 <script src="data/C3-E4_vk_data_O7b_v02.js"></script>
 <script src="C3-E4_vk_viewer_v02.js"></script>
+<script src="../c3e4-reel_v03.js"></script>
 </body>
 </html>

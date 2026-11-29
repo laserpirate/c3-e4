@@ -1,0 +1,69 @@
+/* C3-E4 site UI v03: the posthuman look (near-black, squared, lime for on), body text plain white. Shell only: drawings, maps, legends,
+   data colours and the kodama scenes keep their own colours. Contrast on #0a0a0b / #121215 / #1b1b20:
+   ink #ffffff 19.8 / 18.7 / 17.2 · ink2 #dcdcd6 14.4 / 13.6 / 12.5 · mute #a8a8a2 8.3 / 7.8 / 7.2 · lime #c4f53c 15.5 / 14.7 / 13.5 · black on lime 16.5 */
+@font-face{font-family:'Chakra Petch';font-weight:500;font-display:swap;src:url(fonts/chakra-petch-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:500;font-display:swap;src:url(fonts/chakra-petch-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:'Chakra Petch';font-weight:600;font-display:swap;src:url(fonts/chakra-petch-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:700;font-display:swap;src:url(fonts/ibm-plex-mono-700.woff2) format('woff2')}
+
+:root{
+ --bg:#0a0a0b;--panel:#121215;--panel2:#1b1b20;--line:#2a2a31;
+ --ink:#ffffff;--ink2:#dcdcd6;--mute:#a8a8a2;
+ --on:#c4f53c;--warn:#ff4f63;
+ --acc:#c4f53c;--acc2:#c4f53c;
+ --sans:'Chakra Petch','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+ color-scheme:dark}
+html,body{background:var(--bg)}
+body{background-image:none;color:var(--ink);font-family:var(--sans);font-weight:500}
+h1,h2,h3,main .bar h2{font-family:var(--sans);font-weight:600}
+
+/* links: white and underlined (a shape cue, not a hue cue); lime on hover */
+a,header a,main .bar a,.links a,nav.jump a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+a:hover,header a:hover,main .bar a:hover,.links a:hover{color:var(--on)}
+
+/* buttons and inputs: squared, 1 px line; pressed or chosen = lime fill, black text */
+button,select,input,textarea{border-radius:0}
+button:hover{border-color:var(--mute)}
+button[aria-pressed="true"],.rlist button.on,table.mx button.st.on{background:var(--on);border-color:var(--on);color:#000}
+.rlist button.on b,.rlist button.on span{color:#000}
+label.ck{color:var(--ink)}
+:focus-visible{outline:2px solid var(--on);outline-offset:2px}
+
+/* the home rail: white links; the page you are on is a lime block with black text */
+nav a{color:var(--ink)}
+nav a.on{background:var(--on);color:#000;border-left:0;margin-left:-8px;padding-left:8px;padding-right:8px;text-decoration:none}
+nav a.on:hover{color:#000}
+nav.jump a{background:var(--panel2);text-decoration:none}
+nav.jump a:hover{border-color:var(--on);color:var(--ink)}
+
+/* ---- top bar: the site title goes home; one sister-sites group ---- */
+.c3-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:6px 16px;background:var(--panel);border-bottom:1px solid var(--line);position:relative;z-index:30}
+.c3-top .c3-brand{font:600 17px/1.3 var(--sans);letter-spacing:.04em;color:var(--ink);text-decoration:none;padding:4px 2px}
+.c3-top .c3-brand:hover{color:var(--on);text-decoration:underline}
+.c3-top .c3-id{font:400 15px var(--mono);color:var(--mute)}
+.c3-sis{margin-left:auto;position:relative}
+.c3-sis>summary{list-style:none;cursor:pointer;font:500 15px var(--sans);color:var(--ink);border:1px solid var(--line);background:var(--panel2);padding:4px 10px}
+.c3-sis>summary::-webkit-details-marker{display:none}
+.c3-sis>summary::after{content:' +'}
+.c3-sis[open]>summary{background:var(--on);border-color:var(--on);color:#000}
+.c3-sis[open]>summary::after{content:' \2212'}
+.c3-sis .c3-sis-list{position:absolute;right:0;top:calc(100% + 4px);min-width:220px;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);padding:6px 0;z-index:40}
+.c3-sis .c3-sis-list a{font:500 15px/1.3 var(--sans);color:var(--ink);text-decoration:none;padding:7px 14px}
+.c3-sis .c3-sis-list a:hover,.c3-sis .c3-sis-list a:focus-visible{background:var(--panel2);color:var(--on);text-decoration:underline}
+
+/* ---- the drift reel band: points only; the two buttons sit on solid panels ---- */
+.c3-reel{position:relative;overflow:hidden;background:#000;border-bottom:1px solid var(--line);height:96px}
+.c3-reel.tall{height:clamp(240px,42vh,440px)}
+.c3-reel canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.c3-reel .c3-reel-ui{position:absolute;right:12px;bottom:10px;display:flex;gap:6px;z-index:2}
+.c3-reel.tall .c3-reel-ui{left:16px;right:auto;bottom:16px}
+.c3-reel button{font:400 14px var(--mono);letter-spacing:.06em;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:5px 10px;cursor:pointer;transition:opacity .45s ease}
+.c3-reel button:hover{border-color:var(--on)}
+.c3-reel button.c3-drift[aria-pressed="true"]{background:var(--panel);color:var(--ink);border-color:var(--line)}
+.c3-reel button.c3-drift[aria-pressed="false"]{background:var(--on);color:#000;border-color:var(--on)}
+@media (max-width:600px){.c3-reel{height:104px}.c3-reel .c3-reel-ui{right:8px;bottom:8px}.c3-reel button{font-size:12px;padding:3px 7px;letter-spacing:.02em}.c3-top .c3-brand{font-size:16px}}
+/* inside the home page's frame the viewer drops the bar and the reel (the home page has them) */
+.in-frame .c3-top,.in-frame .c3-reel{display:none}
+/* PlotStand type names: bold white, not a colour */
+ul.types b{color:var(--ink);font-weight:700}

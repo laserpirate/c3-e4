@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* plotstand page: same ground, type and sizes as the C3-E4 home. Labels 16 px (12 pt), titles 19 px (14 pt). Images only. */
 :root{color-scheme:dark;
@@ -30,10 +29,15 @@ figcaption{font:16px var(--mono);color:var(--mute);margin-top:6px}
 figure.tall img{max-width:900px}
 @media (max-width:600px){.grid{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="../c3e4-palette_v01.css">
+<link rel="stylesheet" href="../c3e4-palette_v03.css">
+<style>.c3-bleed{margin-left:-16px;margin-right:-16px}</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add('in-frame')</script>
+<!-- c3e4 ui v03 -->
 </head>
 <body>
-<header><h1>PlotStand</h1><span class="sub">C3-E4</span><a href="../">C3-E4 home</a></header>
+<div class="c3-top c3-bleed"><a class="c3-brand" href="../index.html">Rivers are the Oldest Earth Songs</a><span class="c3-id">C3-E4</span><details class="c3-sis"><summary>Sister sites</summary><nav class="c3-sis-list" aria-label="Sister sites"><a href="https://laserpirate.github.io/dfly/" rel="noopener">Episode 1</a><a href="https://laserpirate.github.io/c3-e2/" rel="noopener">Episode 2</a><a href="https://laserpirate.github.io/c3-e3/" rel="noopener">Episode 3</a><a href="https://laserpirate.github.io/kontrol/" rel="noopener">Kontrol</a><a href="https://laserpirate.github.io/kodamas/" rel="noopener">Kodama index</a><a href="https://laserpirate.github.io/kodama-biomes/" rel="noopener">Kodama biomes</a><a href="https://laserpirate.github.io/venation/" rel="noopener">Venation</a><a href="https://laserpirate.github.io/shanshui-av/" rel="noopener">Shan shui</a><a href="https://laserpirate.github.io/sonar/" rel="noopener">Sonar</a></nav></details></div>
+<div class="c3-reel c3-bleed"><canvas aria-hidden="true"></canvas><div class="c3-reel-ui"><button class="c3-cap" type="button" title="Next scene">&nbsp;</button><button class="c3-drift" type="button" aria-pressed="true" aria-label="Pause background drift">&#9208; drift</button></div></div>
+<header><h1>PlotStand</h1><span class="sub">C3-E4</span><a href="../index.html">C3-E4 home</a></header>
 <ul class="types">
 <li><b>pStand-A</b>: one slot, one sheet (v04, v05).</li>
 <li><b>pStand-B-trio</b>: three slots, back, middle and front, on one base (v08).</li>
@@ -84,5 +88,6 @@ figure.tall img{max-width:900px}
 <figure><a href="img/pStand-A_v04_set4_contact.png"><img src="img/pStand-A_v04_set4_contact.png" alt="pStand-A v04 set 4" loading="lazy"></a><figcaption>v04 · set 4 · 1:2000</figcaption></figure>
 <figure><a href="img/pStand-A_v05_shims_contact.png"><img src="img/pStand-A_v05_shims_contact.png" alt="pStand-A v05 shims" loading="lazy"></a><figcaption>v05 · shims</figcaption></figure>
 </div>
+<script src="../c3e4-reel_v03.js"></script>
 </body>
 </html>
