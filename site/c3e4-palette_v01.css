@@ -1,0 +1,5 @@
+/* C3-E4 site palette v01: dark navy, magenta, black. Interface colours only; drawings, maps and kodama scenes keep their own colours. */
+:root{--bg:#05071a;--panel:#0f1a40;--line:#2a3a7a;--acc:#ff52dc;--acc2:#ffb8f1;--ink:#f0eef6;--mute:#a8b3d8;color-scheme:dark}
+/* point-cloud grain: one still tile, page background only; panels paint over it */
+body{background:var(--bg) url("c3e4-pointcloud_v01.png") repeat}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
