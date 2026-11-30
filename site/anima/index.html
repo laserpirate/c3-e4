@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Anima · C3-E4</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<style>
+/* anima review page: same ground, type and sizes as the C3-E4 pages. Phone first. */
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 var(--sans);margin:0;padding:0 16px 40px;overflow-x:hidden}
+header{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 0 8px}
+h1{font:500 19px var(--sans);margin:0}
+h2{font:500 19px var(--sans);margin:28px 0 10px;border-bottom:1px solid var(--line);padding-bottom:4px}
+header .sub{color:var(--mute);font:16px var(--mono)}
+a{color:var(--acc);font:16px var(--mono)}
+p.wip{font:16px var(--mono);color:var(--ink2);margin:10px 0 0}
+button{font:16px var(--mono);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:0;padding:6px 10px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{border-color:var(--acc);color:var(--acc);text-decoration:underline}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+video{display:block;width:100%;height:auto;background:#000}
+#cut{max-width:1100px;aspect-ratio:16/9}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.fl input{font:16px var(--mono);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:0;padding:7px 10px;width:100%;max-width:340px}
+.fl .n{font:16px var(--mono);color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.shot{border:1px solid var(--line);background:var(--panel);padding:8px;min-width:0}
+.shot .hd{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:0 0 8px}
+.sid{font:700 26px var(--mono);color:var(--ink);letter-spacing:.01em}
+.stt{font:500 19px var(--sans);flex:1 1 auto;min-width:0}
+.shot video{aspect-ratio:16/9}
+.shot p{margin:8px 0 0;overflow-wrap:anywhere}
+.ds{font:16px var(--sans)}
+.st{font:16px var(--mono);color:var(--mute)}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+figure{margin:0;border:1px solid var(--line);background:var(--panel);padding:8px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font:16px var(--mono);color:var(--mute);margin-top:6px}
+dl{font:16px/1.5 var(--mono);margin:0}
+dt{color:var(--ink)}dd{margin:0 0 8px;color:var(--ink2)}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="../c3e4-palette_v03.css">
+<style>.c3-bleed{margin-left:-16px;margin-right:-16px}</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add('in-frame')</script>
+<!-- c3e4 ui v03 -->
+</head>
+<body>
+<div class="c3-top c3-bleed"><a class="c3-brand" href="../index.html">Rivers are the Oldest Earth Songs</a><span class="c3-id">C3-E4</span><details class="c3-sis"><summary>Sister sites</summary><nav class="c3-sis-list" aria-label="Sister sites"><a href="https://laserpirate.github.io/dfly/" rel="noopener">Episode 1</a><a href="https://laserpirate.github.io/c3-e2/" rel="noopener">Episode 2</a><a href="https://laserpirate.github.io/c3-e3/" rel="noopener">Episode 3</a><a href="https://laserpirate.github.io/kontrol/" rel="noopener">Kontrol</a><a href="https://laserpirate.github.io/kodamas/" rel="noopener">Kodama index</a><a href="https://laserpirate.github.io/kodama-biomes/" rel="noopener">Kodama biomes</a><a href="https://laserpirate.github.io/venation/" rel="noopener">Venation</a><a href="https://laserpirate.github.io/shanshui-av/" rel="noopener">Shan shui</a><a href="https://laserpirate.github.io/sonar/" rel="noopener">Sonar</a></nav></details></div>
+<div class="c3-reel c3-bleed"><canvas aria-hidden="true"></canvas><div class="c3-reel-ui"><button class="c3-cap" type="button" title="Next scene">&nbsp;</button><button class="c3-drift" type="button" aria-pressed="true" aria-label="Pause background drift">&#9208; drift</button></div></div>
+<header><h1>Anima · Powers of Two · rough cut v02</h1><span class="sub">C3-E4</span><a href="../index.html">C3-E4 home</a></header>
+<p class="wip">Work in progress. No voice or music yet.</p>
+
+<h2 id="rough-cut">Rough cut</h2>
+<div class="sw" role="group" aria-label="Card layout">
+<button type="button" data-src="cut/assembly_v02_line.mp4" data-poster="posters/assembly_v02_line.jpg" aria-pressed="true">cards as bottom line</button>
+<button type="button" data-src="cut/assembly_v02_edge.mp4" data-poster="posters/assembly_v02_edge.jpg" aria-pressed="false">cards as edge panels</button>
+</div>
+<video id="cut" controls playsinline preload="metadata" poster="posters/assembly_v02_line.jpg" src="cut/assembly_v02_line.mp4"></video>
+
+<h2 id="shots">Shots, film order</h2>
+<div class="fl"><input id="q" type="search" placeholder="filter by id or title" aria-label="Filter shots by id or title" autocomplete="off"><span class="n" id="n">31 shots</span></div>
+<div class="grid" id="list">
+<article class="shot" data-key="s01 s01-1-nashua ident">
+<div class="hd"><span class="sid">S01</span><span class="stt">Ident</span><button class="at" type="button" data-t="0" aria-label="Play the rough cut from 0:00">0:00</button></div>
+<video controls playsinline preload="none" poster="posters/S01-1-nashua.jpg" src="clips/S01-1-nashua.mp4"></video>
+<p class="ds">Retro studio ident, NASHUA wordmark</p><p class="st">Synthwave grid, striped sun, chrome type</p>
+</article>
+<article class="shot" data-key="s02 s02 title">
+<div class="hd"><span class="sid">S02</span><span class="stt">Title</span><button class="at" type="button" data-t="8" aria-label="Play the rough cut from 0:08">0:08</button></div>
+<video controls playsinline preload="none" poster="posters/S02.jpg" src="clips/S02.mp4"></video>
+<p class="ds">Whole site drifting under title</p><p class="st">Points, height ramp colour, vegetation</p>
+</article>
+<article class="shot" data-key="s03 s03 sediment">
+<div class="hd"><span class="sid">S03</span><span class="stt">Sediment</span><button class="at" type="button" data-t="16" aria-label="Play the rough cut from 0:16">0:16</button></div>
+<video controls playsinline preload="none" poster="posters/S03.jpg" src="clips/S03.mp4"></video>
+<p class="ds">Grains drifting at the riverbed</p><p class="st">Warm grains on black</p>
+</article>
+<article class="shot" data-key="s04 s04 nymph">
+<div class="hd"><span class="sid">S04</span><span class="stt">Nymph</span><button class="at" type="button" data-t="24" aria-label="Play the rough cut from 0:24">0:24</button></div>
+<video controls playsinline preload="none" poster="posters/S04.jpg" src="clips/S04.mp4"></video>
+<p class="ds">Nymph on the riverbed</p><p class="st">Episode 1 render, slow push</p>
+</article>
+<article class="shot" data-key="s05 s05 surface">
+<div class="hd"><span class="sid">S05</span><span class="stt">Surface</span><button class="at" type="button" data-t="32" aria-label="Play the rough cut from 0:32">0:32</button></div>
+<video controls playsinline preload="none" poster="posters/S05.jpg" src="clips/S05.mp4"></video>
+<p class="ds">Rise through water to reed</p><p class="st">Episode 1 render, water-line sweep</p>
+</article>
+<article class="shot" data-key="s06 s06 leaf venation">
+<div class="hd"><span class="sid">S06</span><span class="stt">Leaf venation</span><button class="at" type="button" data-t="40" aria-label="Play the rough cut from 0:40">0:40</button></div>
+<video controls playsinline preload="none" poster="posters/S06.jpg" src="clips/S06.mp4"></video>
+<p class="ds">Veins grow, orbit to contour</p><p class="st">Amber lines, pale contours</p>
+</article>
+<article class="shot" data-key="s07 s07 dragonfly flight">
+<div class="hd"><span class="sid">S07</span><span class="stt">Dragonfly flight</span><button class="at" type="button" data-t="48" aria-label="Play the rough cut from 0:48">0:48</button></div>
+<video controls playsinline preload="none" poster="posters/S07.jpg" src="clips/S07.mp4"></video>
+<p class="ds">Darting flight over water, then climb</p><p class="st">Points and white lines</p>
+</article>
+<article class="shot" data-key="s08 s08 canopy">
+<div class="hd"><span class="sid">S08</span><span class="stt">Canopy</span><button class="at" type="button" data-t="56" aria-label="Play the rough cut from 0:56">0:56</button></div>
+<video controls playsinline preload="none" poster="posters/S08.jpg" src="clips/S08.mp4"></video>
+<p class="ds">Looking up, vapour rising</p><p class="st">Points and lines</p>
+</article>
+<article class="shot" data-key="s09 s09 migration">
+<div class="hd"><span class="sid">S09</span><span class="stt">Migration</span><button class="at" type="button" data-t="64" aria-label="Play the rough cut from 1:04">1:04</button></div>
+<video controls playsinline preload="none" poster="posters/S09.jpg" src="clips/S09.mp4"></video>
+<p class="ds">Pull out to flyway routes</p><p class="st">Dot map, fine route lines</p>
+</article>
+<article class="shot" data-key="s10 s10 watershed and leaf">
+<div class="hd"><span class="sid">S10</span><span class="stt">Watershed and leaf</span><button class="at" type="button" data-t="72" aria-label="Play the rough cut from 1:12">1:12</button></div>
+<video controls playsinline preload="none" poster="posters/S10.jpg" src="clips/S10.mp4"></video>
+<p class="ds">Tributaries match leaf veins</p><p class="st">Blue streams, amber leaf</p>
+</article>
+<article class="shot" data-key="s11 s11 confluence">
+<div class="hd"><span class="sid">S11</span><span class="stt">Confluence</span><button class="at" type="button" data-t="80" aria-label="Play the rough cut from 1:20">1:20</button></div>
+<video controls playsinline preload="none" poster="posters/S11.jpg" src="clips/S11.mp4"></video>
+<p class="ds">Confluence on the projection disc</p><p class="st">Blue water on physical model</p>
+</article>
+<article class="shot" data-key="s12 s12 mill dyes">
+<div class="hd"><span class="sid">S12</span><span class="stt">Mill dyes</span><button class="at" type="button" data-t="88" aria-label="Play the rough cut from 1:28">1:28</button></div>
+<video controls playsinline preload="none" poster="posters/S12.jpg" src="clips/S12.mp4"></video>
+<p class="ds">Dye plumes enter grey river</p><p class="st">Grey grains, three dye colours</p>
+</article>
+<article class="shot" data-key="s13 s13 1936 flood">
+<div class="hd"><span class="sid">S13</span><span class="stt">1936 flood</span><button class="at" type="button" data-t="100" aria-label="Play the rough cut from 1:40">1:40</button></div>
+<video controls playsinline preload="none" poster="posters/S13.jpg" src="clips/S13.mp4"></video>
+<p class="ds">Water rises to Flood of Record</p><p class="st">Height ramp, blue water sheet</p>
+</article>
+<article class="shot" data-key="s14 s14 mercury">
+<div class="hd"><span class="sid">S14</span><span class="stt">Mercury</span><button class="at" type="button" data-t="108" aria-label="Play the rough cut from 1:48">1:48</button></div>
+<video controls playsinline preload="none" poster="posters/S14.jpg" src="clips/S14.mp4"></video>
+<p class="ds">Silver points double up food chain</p><p class="st">Outline bodies, silver grains</p>
+</article>
+<article class="shot" data-key="s15 s15 currents">
+<div class="hd"><span class="sid">S15</span><span class="stt">Currents</span><button class="at" type="button" data-t="116" aria-label="Play the rough cut from 1:56">1:56</button></div>
+<video controls playsinline preload="none" poster="posters/S15.jpg" src="clips/S15.mp4"></video>
+<p class="ds">Currents and runoff on disc</p><p class="st">Blue water on physical model</p>
+</article>
+<article class="shot" data-key="s16 s16 phytoremediation">
+<div class="hd"><span class="sid">S16</span><span class="stt">Phytoremediation</span><button class="at" type="button" data-t="124" aria-label="Play the rough cut from 2:04">2:04</button></div>
+<video controls playsinline preload="none" poster="posters/S16.jpg" src="clips/S16.mp4"></video>
+<p class="ds">Surface-flow wetland section animates</p><p class="st">Line diagram, blue water</p>
+</article>
+<article class="shot" data-key="s17-o3o6 s17-o3o6 o-3/o-6 plan">
+<div class="hd"><span class="sid">S17-O3O6</span><span class="stt">O-3/O-6 plan</span><button class="at" type="button" data-t="132" aria-label="Play the rough cut from 2:12">2:12</button></div>
+<video controls playsinline preload="none" poster="posters/S17-O3O6.jpg" src="clips/S17-O3O6.mp4"></video>
+<p class="ds">Plan flyover of Observatory</p><p class="st">White lines, amber glow</p>
+</article>
+<article class="shot" data-key="s18-o3o6 s18-o3o6 o-3/o-6 axon">
+<div class="hd"><span class="sid">S18-O3O6</span><span class="stt">O-3/O-6 axon</span><button class="at" type="button" data-t="140" aria-label="Play the rough cut from 2:20">2:20</button></div>
+<video controls playsinline preload="none" poster="posters/S18-O3O6.jpg" src="clips/S18-O3O6.mp4"></video>
+<p class="ds">Fly in to axon</p><p class="st">Height ramp, white outlines</p>
+</article>
+<article class="shot" data-key="s19-o3o6 s19-o3o6 o-3/o-6 exploded">
+<div class="hd"><span class="sid">S19-O3O6</span><span class="stt">O-3/O-6 exploded</span><button class="at" type="button" data-t="148" aria-label="Play the rough cut from 2:28">2:28</button></div>
+<video controls playsinline preload="none" poster="posters/S19-O3O6.jpg" src="clips/S19-O3O6.mp4"></video>
+<p class="ds">Layers separate on turntable</p><p class="st">White lines and points</p>
+</article>
+<article class="shot" data-key="s17-o5 s17-o5 o-5 plan">
+<div class="hd"><span class="sid">S17-O5</span><span class="stt">O-5 plan</span><button class="at" type="button" data-t="156" aria-label="Play the rough cut from 2:36">2:36</button></div>
+<video controls playsinline preload="none" poster="posters/S17-O5.jpg" src="clips/S17-O5.mp4"></video>
+<p class="ds">Plan flyover with planting</p><p class="st">Amber planting, white lines</p>
+</article>
+<article class="shot" data-key="s18-o5 s18-o5 o-5 axon">
+<div class="hd"><span class="sid">S18-O5</span><span class="stt">O-5 axon</span><button class="at" type="button" data-t="164" aria-label="Play the rough cut from 2:44">2:44</button></div>
+<video controls playsinline preload="none" poster="posters/S18-O5.jpg" src="clips/S18-O5.mp4"></video>
+<p class="ds">Fly in to axon</p><p class="st">Height ramp, vegetation</p>
+</article>
+<article class="shot" data-key="s19-o5 s19-o5 o-5 exploded">
+<div class="hd"><span class="sid">S19-O5</span><span class="stt">O-5 exploded</span><button class="at" type="button" data-t="172" aria-label="Play the rough cut from 2:52">2:52</button></div>
+<video controls playsinline preload="none" poster="posters/S19-O5.jpg" src="clips/S19-O5.mp4"></video>
+<p class="ds">Layers separate on turntable</p><p class="st">Points and lines</p>
+</article>
+<article class="shot" data-key="s17-o7 s17-o7 ring islands plan">
+<div class="hd"><span class="sid">S17-O7</span><span class="stt">Ring islands plan</span><button class="at" type="button" data-t="180" aria-label="Play the rough cut from 3:00">3:00</button></div>
+<video controls playsinline preload="none" poster="posters/S17-O7.jpg" src="clips/S17-O7.mp4"></video>
+<p class="ds">Plan flyover of ring islands</p><p class="st">White contour lines</p>
+</article>
+<article class="shot" data-key="s18-o7 s18-o7 ring islands axon">
+<div class="hd"><span class="sid">S18-O7</span><span class="stt">Ring islands axon</span><button class="at" type="button" data-t="188" aria-label="Play the rough cut from 3:08">3:08</button></div>
+<video controls playsinline preload="none" poster="posters/S18-O7.jpg" src="clips/S18-O7.mp4"></video>
+<p class="ds">Fly in to axon</p><p class="st">Violet height ramp</p>
+</article>
+<article class="shot" data-key="s19-o7 s19-o7 ring islands exploded">
+<div class="hd"><span class="sid">S19-O7</span><span class="stt">Ring islands exploded</span><button class="at" type="button" data-t="196" aria-label="Play the rough cut from 3:16">3:16</button></div>
+<video controls playsinline preload="none" poster="posters/S19-O7.jpg" src="clips/S19-O7.mp4"></video>
+<p class="ds">Layers separate on turntable</p><p class="st">Wing fields colour bands</p>
+</article>
+<article class="shot" data-key="s17-o7b s17-o7b recursive islands plan">
+<div class="hd"><span class="sid">S17-O7b</span><span class="stt">Recursive islands plan</span><button class="at" type="button" data-t="204" aria-label="Play the rough cut from 3:24">3:24</button></div>
+<video controls playsinline preload="none" poster="posters/S17-O7b.jpg" src="clips/S17-O7b.mp4"></video>
+<p class="ds">Plan flyover of 36 islands</p><p class="st">White contour lines</p>
+</article>
+<article class="shot" data-key="s18-o7b s18-o7b recursive islands axon">
+<div class="hd"><span class="sid">S18-O7b</span><span class="stt">Recursive islands axon</span><button class="at" type="button" data-t="212" aria-label="Play the rough cut from 3:32">3:32</button></div>
+<video controls playsinline preload="none" poster="posters/S18-O7b.jpg" src="clips/S18-O7b.mp4"></video>
+<p class="ds">Fly in to axon</p><p class="st">Violet height ramp</p>
+</article>
+<article class="shot" data-key="s19-o7b s19-o7b recursive islands exploded">
+<div class="hd"><span class="sid">S19-O7b</span><span class="stt">Recursive islands exploded</span><button class="at" type="button" data-t="220" aria-label="Play the rough cut from 3:40">3:40</button></div>
+<video controls playsinline preload="none" poster="posters/S19-O7b.jpg" src="clips/S19-O7b.mp4"></video>
+<p class="ds">Layers separate on turntable</p><p class="st">Wing fields colour bands</p>
+</article>
+<article class="shot" data-key="s21 s21 rain room">
+<div class="hd"><span class="sid">S21</span><span class="stt">Rain room</span><button class="at" type="button" data-t="228" aria-label="Play the rough cut from 3:48">3:48</button></div>
+<video controls playsinline preload="none" poster="posters/S21.jpg" src="clips/S21.mp4"></video>
+<p class="ds">Rain falling in the room</p><p class="st">Dark, fine lines, falling points</p>
+</article>
+<article class="shot" data-key="s22 s22 ending">
+<div class="hd"><span class="sid">S22</span><span class="stt">Ending</span><button class="at" type="button" data-t="236" aria-label="Play the rough cut from 3:56">3:56</button></div>
+<video controls playsinline preload="none" poster="posters/S22.jpg" src="clips/S22.mp4"></video>
+<p class="ds">Pull out over reed field</p><p class="st">Lines and amber points</p>
+</article>
+<article class="shot" data-key="s23 s23 end card">
+<div class="hd"><span class="sid">S23</span><span class="stt">End card</span><button class="at" type="button" data-t="244" aria-label="Play the rough cut from 4:04">4:04</button></div>
+<video controls playsinline preload="none" poster="posters/S23.jpg" src="clips/S23.mp4"></video>
+<p class="ds">Title, course, software list</p><p class="st">White mono type on black</p>
+</article>
+</div>
+
+<h2 id="sheets">Contact sheets</h2>
+<div class="sheets">
+<figure><a href="sheets/contact-cards.jpg"><img src="sheets/contact-cards.jpg" alt="Contact sheet, one frame per shot with its cards" loading="lazy"></a><figcaption>One frame per shot with its cards</figcaption></figure>
+<figure><a href="sheets/contact-takes.jpg"><img src="sheets/contact-takes.jpg" alt="Contact sheet, every take" loading="lazy"></a><figcaption>Every take</figcaption></figure>
+<figure><a href="sheets/contact-idents.jpg"><img src="sheets/contact-idents.jpg" alt="Contact sheet, the idents" loading="lazy"></a><figcaption>The idents</figcaption></figure>
+</div>
+
+<h2 id="legend">Legend</h2>
+<dl>
+<dt>S + number</dt><dd>the storyboard number</dd>
+<dt>O-3/O-6, O-5</dt><dd>the observatories</dd>
+<dt>O-7</dt><dd>ring islands</dd>
+<dt>O-7b</dt><dd>recursive islands</dd>
+<dt>time</dt><dd>where the shot sits in the rough cut; tap it to play the cut from there</dd>
+<dt>take length</dt><dd>takes on disk are 16 seconds (the ident and the end card 8)</dd>
+</dl>
+<script src="../c3e4-reel_v03.js"></script>
+<script>
+(function(){
+var v=document.getElementById('cut'),sw=document.querySelectorAll('.sw button');
+sw.forEach(function(b){b.addEventListener('click',function(){
+ if(b.getAttribute('aria-pressed')==='true')return;
+ var t=v.currentTime,go=!v.paused;
+ sw.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ v.poster=b.dataset.poster;v.src=b.dataset.src;
+ v.addEventListener('loadedmetadata',function f(){v.removeEventListener('loadedmetadata',f);if(t>0)v.currentTime=t;if(go)v.play();});
+ v.load();
+});});
+document.querySelectorAll('.at').forEach(function(b){b.addEventListener('click',function(){
+ var t=+b.dataset.t;document.getElementById('rough-cut').scrollIntoView({behavior:'smooth'});
+ var go=function(){v.currentTime=t;v.play();};
+ if(v.readyState>=1)go();else{v.addEventListener('loadedmetadata',function f(){v.removeEventListener('loadedmetadata',f);go();});v.load();}
+});});
+document.addEventListener('play',function(e){document.querySelectorAll('video').forEach(function(x){if(x!==e.target&&!x.paused)x.pause();});},true);
+var q=document.getElementById('q'),n=document.getElementById('n'),cs=document.querySelectorAll('.shot');
+q.addEventListener('input',function(){var s=q.value.trim().toLowerCase(),k=0;
+ cs.forEach(function(c){var on=!s||c.dataset.key.indexOf(s)>=0;c.hidden=!on;if(on)k++;});n.textContent=k+(k===1?' shot':' shots');});
+})();
+</script>
+</body>
+</html>
