@@ -1,0 +1,439 @@
+{
+  "version": "v04",
+  "site": {
+    "title": "C3-E4",
+    "home": "index.html"
+  },
+  "menu": [
+    "kodamas",
+    "venation",
+    "plotstand",
+    "anima"
+  ],
+  "more": {
+    "label": "More",
+    "pages": [
+      {
+        "title": "Sources and citations",
+        "href": "sources.html"
+      },
+      {
+        "title": "Site map",
+        "href": "sitemap.html"
+      }
+    ],
+    "out_heading": "Other sites",
+    "out": [
+      {
+        "title": "Episode 1 site",
+        "href": "https://laserpirate.github.io/dfly/"
+      },
+      {
+        "title": "Episode 2 site",
+        "href": "https://laserpirate.github.io/c3-e2/"
+      },
+      {
+        "title": "Episode 3 site",
+        "href": "https://laserpirate.github.io/c3-e3/"
+      },
+      {
+        "title": "All Kodamas (Kodama index)",
+        "href": "https://laserpirate.github.io/kodamas/"
+      },
+      {
+        "title": "Kodama biomes",
+        "href": "https://laserpirate.github.io/kodama-biomes/"
+      },
+      {
+        "title": "Venation lab",
+        "href": "https://laserpirate.github.io/venation/"
+      },
+      {
+        "title": "Shan shui",
+        "href": "https://laserpirate.github.io/shanshui-av/"
+      },
+      {
+        "title": "Sonar",
+        "href": "https://laserpirate.github.io/sonar/"
+      },
+      {
+        "title": "Kontrol (course dashboard)",
+        "href": "https://laserpirate.github.io/kontrol/"
+      }
+    ]
+  },
+  "projects": {
+    "kodamas": {
+      "label": "Kodamas",
+      "page": "kodamas/index.html",
+      "tree": "Design · Observatory kodama pages",
+      "desc": "Kodama pages of the main Observatories, the O-7 waterfall demos and the Venation landforms viewer.",
+      "image": "main-kodamas/img/prints_contact-sheet_v02.jpg",
+      "categories": [
+        {
+          "name": "Main Kodamas",
+          "items": [
+            {
+              "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
+              "version": "v19c",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-3 with O-6"
+            },
+            {
+              "title": "O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19c.html",
+              "version": "v19c",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-5"
+            },
+            {
+              "title": "O-8 (was O-7a) ring islands",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19c.html",
+              "version": "v19c",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-8 (was O-7a)"
+            },
+            {
+              "title": "O-9 (was O-7b) recursive islands",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19c.html",
+              "version": "v19c",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-9 (was O-7b)"
+            },
+            {
+              "title": "Progress page",
+              "href": "main-kodamas/index.html",
+              "version": "",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true
+            },
+            {
+              "title": "Arch D prints, issue 2 (zip, 42 MB)",
+              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v02-0323/C3-E4_main-kodamas_prints-archD_v02_posted-0323.zip",
+              "version": "",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": false,
+              "short": "Prints, issue 2 (zip)"
+            },
+            {
+              "title": "Arch D prints, issue 1 (zip, 76 MB)",
+              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v01-0259/C3-E4_main-kodamas_prints-archD_v01_posted-0259.zip",
+              "version": "v01",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": false,
+              "short": "Prints, issue 1 (zip)"
+            }
+          ],
+          "earlier": [
+            {
+              "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19b.html",
+              "version": "v19b",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-3 with O-6"
+            },
+            {
+              "title": "O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19b.html",
+              "version": "v19b",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-5"
+            },
+            {
+              "title": "O-8 (was O-7a) ring islands",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19b.html",
+              "version": "v19b",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-8 (was O-7a)"
+            },
+            {
+              "title": "O-9 (was O-7b) recursive islands",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19b.html",
+              "version": "v19b",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-9 (was O-7b)"
+            },
+            {
+              "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19.html",
+              "version": "v19",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-3 with O-6"
+            },
+            {
+              "title": "O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19.html",
+              "version": "v19",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-5"
+            },
+            {
+              "title": "O-8 (was O-7a) ring islands",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19.html",
+              "version": "v19",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-8 (was O-7a)"
+            },
+            {
+              "title": "O-9 (was O-7b) recursive islands",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19.html",
+              "version": "v19",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-9 (was O-7b)"
+            }
+          ]
+        },
+        {
+          "name": "O-7 waterfall",
+          "items": [
+            {
+              "title": "O-7a ring islands, trop waterfall",
+              "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_v02.html",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-7a ring islands"
+            },
+            {
+              "title": "O-7b recursive islands, trop waterfall",
+              "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_v02.html",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-7b recursive islands"
+            },
+            {
+              "title": "O-7a ring islands, overlook straight",
+              "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_overlook-straight_v01.html",
+              "version": "v01",
+              "status": "earlier",
+              "date": "2026-11-30",
+              "frame": true,
+              "short": "O-7a, overlook straight"
+            },
+            {
+              "title": "O-7b recursive islands, overlook snake",
+              "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_overlook-snake_v01.html",
+              "version": "v01",
+              "status": "earlier",
+              "date": "2026-11-30",
+              "frame": true,
+              "short": "O-7b, overlook snake"
+            },
+            {
+              "title": "O-7 waterfall demo page",
+              "href": "kodama-o7/index.html",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "Demo page"
+            }
+          ]
+        },
+        {
+          "name": "Venation landforms",
+          "items": [
+            {
+              "title": "Venation landforms viewer",
+              "href": "venation-landforms/index.html",
+              "version": "v01",
+              "status": "live",
+              "date": "2026-11-25",
+              "frame": false
+            }
+          ]
+        }
+      ]
+    },
+    "venation": {
+      "label": "Venation",
+      "page": "venation/index.html",
+      "tree": "Design · Venation landforms tool",
+      "desc": "The Venation landforms viewer: venation textures on the ground of eight Observatory pages.",
+      "image": "img/c3e4-card_venation_v04.jpg",
+      "categories": [
+        {
+          "name": "Venation landforms",
+          "items": [
+            {
+              "title": "Venation landforms viewer",
+              "href": "venation-landforms/index.html",
+              "version": "v01",
+              "status": "live",
+              "date": "2026-11-25",
+              "frame": false
+            }
+          ]
+        },
+        {
+          "name": "Other sites",
+          "items": [
+            {
+              "title": "Venation lab",
+              "href": "https://laserpirate.github.io/venation/",
+              "version": "",
+              "status": "",
+              "date": "",
+              "frame": false
+            }
+          ]
+        }
+      ]
+    },
+    "plotstand": {
+      "label": "PlotStand",
+      "page": "plotstand/index.html",
+      "tree": "Fabrication · Plot stands",
+      "desc": "Plot stands A, B-trio and C-trio-LED: bed pairings cheat sheets, plates, parts and set contact sheets.",
+      "image": "plotstand/img/pStand_bed-pairings_cheat-sheet_v03.png",
+      "categories": [
+        {
+          "name": "Cheat sheets",
+          "items": [
+            {
+              "title": "Bed pairings",
+              "href": "plotstand/index.html#cheat",
+              "version": "",
+              "status": "",
+              "date": "2026-11-30",
+              "frame": false
+            }
+          ]
+        },
+        {
+          "name": "Plates and parts",
+          "items": [
+            {
+              "title": "Plates",
+              "href": "plotstand/index.html#plates",
+              "version": "",
+              "status": "",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "Parts",
+              "href": "plotstand/index.html#parts",
+              "version": "",
+              "status": "",
+              "date": "2026-11-30",
+              "frame": false
+            }
+          ]
+        },
+        {
+          "name": "Sets",
+          "items": [
+            {
+              "title": "pStand-C-trio-LED sets",
+              "href": "plotstand/index.html#sets-c",
+              "version": "v03",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "pStand-B-trio sets",
+              "href": "plotstand/index.html#sets-b",
+              "version": "v09",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "pStand-A sets",
+              "href": "plotstand/index.html#sets-a",
+              "version": "v06",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            }
+          ]
+        }
+      ]
+    },
+    "anima": {
+      "label": "Anima",
+      "page": "anima/index.html",
+      "tree": "Media · Animation",
+      "desc": "Powers of Two rough cut v02: the cut, 31 shot clips in film order and contact sheets.",
+      "image": "anima/posters/S01-1-nashua.jpg",
+      "categories": [
+        {
+          "name": "Powers of Two",
+          "items": [
+            {
+              "title": "Rough cut",
+              "href": "anima/index.html#rough-cut",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "Shots, film order",
+              "href": "anima/index.html#shots",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "Contact sheets",
+              "href": "anima/index.html#sheets",
+              "version": "v02",
+              "status": "live",
+              "date": "2026-11-30",
+              "frame": false
+            },
+            {
+              "title": "Legend",
+              "href": "anima/index.html#legend",
+              "version": "",
+              "status": "",
+              "date": "2026-11-30",
+              "frame": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "newest": {
+    "project": "kodamas",
+    "title": "Main Kodamas, kodama pages v19c",
+    "date": "1 Dec 2026",
+    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html"
+  }
+}

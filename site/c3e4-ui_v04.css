@@ -1,0 +1,136 @@
+/* c3e4-ui_v04.css: the C3-E4 site shell, UI v04. All-blue look recovered from commit dca8177 (ground #07090e, panel #10131c,
+   rule #2c3150, blue #9fc8f0) with plain white text. Top bar on every page, a left rail per project, no nested pages.
+   Contrast on #07090e / #10131c: white 19.6 / 18.4 · blue #9fc8f0 11.1 / 10.4 · blue2 #e6deff 15.6 / 14.6 (all above 4.5).
+   Active and hover differ by more than hue: underline, weight 700 and a 3 px bar. Fonts are local (IBM Plex Mono 400, 700). */
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:700;font-display:swap;src:url(fonts/ibm-plex-mono-700.woff2) format("woff2")}
+
+:root{color-scheme:dark;
+ --bg:#07090e;--panel:#10131c;--panel2:#171b28;--line:#2c3150;
+ --ink:#ffffff;--ink2:#ffffff;--mute:#ffffff;
+ --acc:#9fc8f0;--acc2:#e6deff;--on:#9fc8f0;--warn:#ff8a8a;
+ --sans:"IBM Plex Mono",ui-monospace,Consolas,monospace;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+ --c4-bar:45px;--c4-rail-w:290px}
+html,body{background:var(--bg)}
+html{scroll-padding-top:calc(var(--c4-bar) + 8px)}
+body.c4{color:var(--ink);font-family:var(--mono);background-image:none;padding-top:var(--c4-bar)!important;margin:0}
+body.c4.c4-has-rail{padding-left:calc(var(--c4-rail-w) + 16px)!important}
+html.c4-folded body.c4.c4-has-rail{padding-left:16px!important}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.c4 a{color:var(--acc)}
+.c4 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+
+/* ---- top bar ---- */
+.c4-bar{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;flex-wrap:wrap;align-items:stretch;gap:0 6px;min-height:44px;
+ padding:0 12px;background:var(--panel);border-bottom:1px solid var(--line);font:400 15px/1.2 var(--mono)}
+.c4-bar a{color:var(--ink);text-decoration:none}
+.c4-brand{display:flex;align-items:center;font-weight:700;font-size:16px;letter-spacing:.04em;color:var(--ink)!important;padding:0 10px 0 4px;border-right:1px solid var(--line);margin-right:4px}
+.c4-brand:hover{text-decoration:underline!important}
+.c4-menu{display:flex;flex-wrap:wrap;align-items:stretch;gap:0 2px;flex:1 1 auto;min-width:0}
+.c4-menu>a,.c4-more>summary{display:flex;align-items:center;padding:0 10px;min-height:43px;color:var(--acc)!important;border-bottom:3px solid transparent;border-top:3px solid transparent}
+.c4-menu>a:hover,.c4-more>summary:hover{text-decoration:underline;text-underline-offset:4px}
+.c4-menu>a[aria-current="page"]{color:var(--ink)!important;font-weight:700;border-bottom-color:var(--acc)}
+.c4-more{position:relative;display:flex;margin-left:auto}
+.c4-more>summary{list-style:none;cursor:pointer;user-select:none}
+.c4-more>summary::-webkit-details-marker{display:none}
+.c4-more>summary::after{content:"\25BE";margin-left:6px}
+.c4-more[open]>summary{color:var(--ink)!important;font-weight:700;border-bottom-color:var(--acc)}
+.c4-more-list{position:absolute;right:0;top:100%;min-width:260px;max-height:calc(100dvh - var(--c4-bar) - 8px);overflow-y:auto;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);padding:6px 0;z-index:1001}
+.c4-more-list a{padding:8px 14px;color:var(--acc)!important;border-left:3px solid transparent}
+.c4-more-list a:hover,.c4-more-list a:focus-visible{background:var(--panel2);text-decoration:underline}
+.c4-more-list a[aria-current="page"]{color:var(--ink)!important;font-weight:700;border-left-color:var(--acc)}
+.c4-more-list .c4-h{font-weight:700;color:var(--ink);padding:10px 14px 4px;border-top:1px solid var(--line);margin-top:4px}
+.c4-railbtn{display:none;align-self:center;font:400 15px var(--mono);color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:0;padding:6px 10px;cursor:pointer;margin-right:4px}
+.c4-railbtn:hover{border-color:var(--acc)}
+html.c4-js .c4-has-rail .c4-railbtn{display:block}
+html.c4-js:not(.c4-folded) .c4-has-rail .c4-railbtn{display:none}
+
+/* ---- left rail ---- */
+.c4-rail{box-sizing:border-box;position:fixed;top:var(--c4-bar);left:0;bottom:0;width:var(--c4-rail-w);z-index:900;background:var(--panel);border-right:1px solid var(--line);
+ overflow-y:auto;overflow-x:hidden;padding:6px 14px 10px;font:400 15px/1.28 var(--mono);scrollbar-width:thin}
+html.c4-folded .c4-rail{display:none}
+.c4-rail-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.c4-rail-head a{font-weight:700;color:var(--ink)!important;text-decoration:none}
+.c4-rail-head a:hover{text-decoration:underline}
+.c4-fold{font:400 14px var(--mono);color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:0;padding:3px 8px;cursor:pointer;display:none}
+html.c4-js .c4-fold{display:block}
+.c4-fold:hover{border-color:var(--acc)}
+.c4-cat{font:700 15px/1.3 var(--mono);color:var(--ink);margin:10px 0 2px;padding-top:6px;border-top:1px solid var(--line)}
+.c4-rail-head+.c4-cat{border-top:0;padding-top:0;margin-top:8px}
+.c4-rail ul{list-style:none;margin:0;padding:0}
+.c4-rail li{margin:0}
+.c4-rail li a{display:block;padding:3px 6px 3px 9px;margin-left:-9px;border-left:3px solid transparent;color:var(--acc)!important;text-decoration:none}
+.c4-rail li a:hover{text-decoration:underline}
+.c4-rail li a[aria-current="page"]{color:var(--ink)!important;font-weight:700;border-left-color:var(--acc);background:var(--panel2)}
+.c4-v{white-space:nowrap}
+.c4-live{display:inline-block;font-size:14px;font-weight:700;color:var(--bg);background:var(--acc);padding:0 5px;margin-left:4px;line-height:1.35}
+.c4-was{font-size:14px;color:var(--ink);border:1px solid var(--line);padding:0 5px;margin-left:4px}
+.c4-ext::after{content:" \2197"}
+.c4-earlier{margin-top:6px}
+.c4-earlier>summary{cursor:pointer;color:var(--ink);font-size:15px;padding:4px 0}
+.c4-earlier>summary:hover{text-decoration:underline}
+.c4-rail li.c4-row{padding:2px 0;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+.c4-rail li.c4-row a{display:inline;padding:2px 0;margin:0;border-left:0;text-decoration:underline;text-underline-offset:3px}
+.c4-rail li.c4-row a[aria-current="page"]{background:none;text-decoration-thickness:3px}
+.c4-rowv{font-weight:700;color:var(--ink);min-width:3.2em}
+.c4-grip{position:absolute;top:0;right:0;bottom:0;width:8px;cursor:col-resize;background:transparent;display:none}
+html.c4-js .c4-grip{display:block}
+.c4-grip:hover,.c4-grip:focus-visible,.c4-grip.drag{background:var(--line)}
+
+/* ---- page content made by the shell (home, project pages, sources, site map) ---- */
+.c4-page{max-width:1180px;padding:20px 16px 48px}
+.c4-page h1{font:700 22px/1.25 var(--mono);color:var(--ink);margin:0 0 6px}
+.c4-page h2{font:700 18px/1.3 var(--mono);color:var(--ink);margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+.c4-page p,.c4-page li{font:400 16px/1.5 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.c4-page .c4-tree{font-size:15px}
+.c4-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:12px 0 0;padding:0;list-style:none}
+.c4-card{border:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column}
+.c4-card a.c4-cardlink{display:flex;flex-direction:column;height:100%;color:var(--ink)!important;text-decoration:none}
+.c4-card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#f6f6f6;border-bottom:1px solid var(--line)}
+.c4-card b{font:700 18px var(--mono);color:var(--acc);padding:10px 12px 2px}
+.c4-card a.c4-cardlink:hover b{text-decoration:underline}
+.c4-card span{font:400 15px/1.45 var(--mono);color:var(--ink);padding:0 12px 12px}
+.c4-newest{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:10px 14px;margin:10px 0 0}
+.c4-newest a{font-weight:700}
+.c4-list{list-style:none;padding:0;margin:6px 0 0}
+.c4-list li{padding:6px 0;border-bottom:1px solid var(--line)}
+.c4-list li a{font-weight:700}
+.c4-tree-map ul{margin:4px 0 8px;padding-left:22px}
+.c4-tree-map li{padding:2px 0}
+.c4-foot{border-top:1px solid var(--line);margin-top:40px;padding:12px 0;font:400 15px var(--mono);display:flex;flex-wrap:wrap;gap:6px 20px}
+
+/* ---- one framed page: the frame fills the content area and only it scrolls ---- */
+html:has(body.c4-view){overflow:hidden}
+body.c4-view{box-sizing:border-box;height:100vh;height:100dvh;overflow:hidden}
+.c4-viewmain{position:fixed;top:var(--c4-bar);left:var(--c4-rail-w);right:0;bottom:0;display:flex;flex-direction:column;min-width:0}
+html.c4-folded .c4-viewmain{left:0}
+.c4-viewbar{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:6px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
+.c4-viewbar h1{font:700 16px/1.3 var(--mono);color:var(--ink);margin:0}
+.c4-viewbar a{font:400 15px var(--mono)}
+.c4-viewmain iframe{flex:1 1 auto;width:100%;min-height:0;border:0;background:var(--bg);display:block}
+
+/* ---- a tool page that fills the screen (Venation landforms viewer) under the top bar ---- */
+body.c4.c4-tool{padding-bottom:0!important}
+@media (min-width:1100px){body.c4-tool .frame{height:calc(100vh - var(--c4-bar));height:calc(100dvh - var(--c4-bar))}}
+/* under 1100 px the viewer is one long page: its inner lists open out so the page keeps one scroll bar */
+@media (max-width:1099.98px){body.c4-tool .rlist{max-height:none;overflow:visible}body.c4-tool .stagefoot{overflow:visible}}
+
+/* ---- phone and narrow: rail slides in over the page ---- */
+@media (max-width:820px){
+ :root{--c4-rail-w:0px}
+ .c4-bar{padding:0 8px;font-size:14px}
+ .c4-brand{font-size:15px;padding:0 8px 0 2px}
+ .c4-menu>a,.c4-more>summary{padding:0 7px;min-height:40px}
+ .c4-more-list{position:fixed;left:8px;right:8px;top:var(--c4-bar);min-width:0}
+ body.c4.c4-has-rail{padding-left:16px!important}
+ html.c4-js .c4-has-rail .c4-railbtn,html.c4-js:not(.c4-folded) .c4-has-rail .c4-railbtn{display:block}
+ html.c4-js .c4-rail{width:min(86vw,330px);transform:translateX(-102%);transition:transform .2s ease;box-shadow:none}
+ html.c4-js.c4-rail-open .c4-rail{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.55)}
+ html.c4-js.c4-folded .c4-rail{display:block}
+ html:not(.c4-js) .c4-rail{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);margin:0 -16px}
+ .c4-grip{display:none!important}
+ .c4-viewmain{left:0}
+ .c4-page{padding:14px 0 40px}
+ .c4-cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.c4-rail{transition:none!important}}
