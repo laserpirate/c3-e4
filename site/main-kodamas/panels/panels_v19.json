@@ -1,0 +1,98 @@
+{
+ "01": {
+  "stem": "C3-E4_main-kodamas_01_reach-plan_v01",
+  "jpg": "C3-E4_main-kodamas_01_reach-plan_v01_web.jpg",
+  "subject": "Reach \u00b7 the five main Kodamas \u00b7 plan \u00b7 1:2000",
+  "src": "C3-E4_main-kodamas_01_reach-plan_v01.png"
+ },
+ "02": {
+  "stem": "C3-E4_main-kodamas_02_o3-o6-plan_v01",
+  "jpg": "C3-E4_main-kodamas_02_o3-o6-plan_v01_web.jpg",
+  "subject": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields \u00b7 plan \u00b7 1:1000",
+  "src": "C3-E4_main-kodamas_02_o3-o6-plan_v01.png"
+ },
+ "03": {
+  "stem": "C3-E4_main-kodamas_03_o5-plan_v03",
+  "jpg": "C3-E4_main-kodamas_03_o5-plan_v03_web.jpg",
+  "subject": "O-5 Wildlife Refuge \u00b7 plan \u00b7 1:1000",
+  "src": "C3-E4_main-kodamas_03_o5-plan_v03.png"
+ },
+ "04": {
+  "stem": "C3-E4_main-kodamas_04_o8-o9-plans_v01",
+  "jpg": "C3-E4_main-kodamas_04_o8-o9-plans_v01_web.jpg",
+  "subject": "O-8 (was O-7a) \u00b7 ring islands and O-9 (was O-7b) \u00b7 recursive islands \u00b7 plans \u00b7 1:1000 and 1:250",
+  "src": "C3-E4_main-kodamas_04_o8-o9-plans_v01.png"
+ },
+ "05": {
+  "stem": "C3-E4_main-kodamas_05_o3-o6-sections_v01",
+  "jpg": "C3-E4_main-kodamas_05_o3-o6-sections_v01_web.jpg",
+  "subject": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields \u00b7 sections",
+  "src": "C3-E4_main-kodamas_05_o3-o6-sections_v01.png"
+ },
+ "06": {
+  "stem": "C3-E4_main-kodamas_06_east-sections_v01",
+  "jpg": "C3-E4_main-kodamas_06_east-sections_v01_web.jpg",
+  "subject": "O-5, O-8 and O-9 \u00b7 sections \u00b7 1:150 and 1:250",
+  "src": "C3-E4_main-kodamas_06_east-sections_v01.png"
+ },
+ "07": {
+  "stem": "C3-E4_main-kodamas_07_o3-axon_v02",
+  "jpg": "C3-E4_main-kodamas_07_o3-axon_v02_web.jpg",
+  "subject": "O-3 Sky Mirrors \u00b7 axon",
+  "src": "C3-E4_main-kodamas_07_o3-axon_v02.png"
+ },
+ "08": {
+  "stem": "C3-E4_main-kodamas_08_o6-axon_v02",
+  "jpg": "C3-E4_main-kodamas_08_o6-axon_v02_web.jpg",
+  "subject": "O-6 Exuvial Reed Fields \u00b7 axon",
+  "src": "C3-E4_main-kodamas_08_o6-axon_v02.png"
+ },
+ "09": {
+  "stem": "C3-E4_main-kodamas_09_o5-axon_v03",
+  "jpg": "C3-E4_main-kodamas_09_o5-axon_v03_web.jpg",
+  "subject": "O-5 Wildlife Refuge \u00b7 axon \u00b7 1:400",
+  "src": "C3-E4_main-kodamas_09_o5-axon_v03.png"
+ },
+ "10": {
+  "stem": "C3-E4_main-kodamas_10_o8-axon_v01",
+  "jpg": "C3-E4_main-kodamas_10_o8-axon_v01_web.jpg",
+  "subject": "O-8 (was O-7a) \u00b7 ring islands \u00b7 axon \u00b7 1:250",
+  "src": "C3-E4_main-kodamas_10_o8-axon_v01.png"
+ },
+ "11": {
+  "stem": "C3-E4_main-kodamas_11_o9-axon_v02",
+  "jpg": "C3-E4_main-kodamas_11_o9-axon_v02_web.jpg",
+  "subject": "O-9 (was O-7b) \u00b7 recursive islands \u00b7 axon \u00b7 1:250",
+  "src": "C3-E4_main-kodamas_11_o9-axon_v02.png"
+ },
+ "12": {
+  "stem": "C3-E4_main-kodamas_12_o3-axon-exploded_v01",
+  "jpg": "C3-E4_main-kodamas_12_o3-axon-exploded_v01_web.jpg",
+  "subject": "O-3 Sky Mirrors \u00b7 exploded axon",
+  "src": "C3-E4_main-kodamas_12_o3-axon-exploded_v01.png"
+ },
+ "13": {
+  "stem": "C3-E4_main-kodamas_13_o6-axon-exploded_v01",
+  "jpg": "C3-E4_main-kodamas_13_o6-axon-exploded_v01_web.jpg",
+  "subject": "O-6 Exuvial Reed Fields \u00b7 exploded axon",
+  "src": "C3-E4_main-kodamas_13_o6-axon-exploded_v01.png"
+ },
+ "14": {
+  "stem": "C3-E4_main-kodamas_14_o5-axon-exploded_v01",
+  "jpg": "C3-E4_main-kodamas_14_o5-axon-exploded_v01_web.jpg",
+  "subject": "O-5 Wildlife Refuge \u00b7 exploded axon",
+  "src": "C3-E4_main-kodamas_14_o5-axon-exploded_v01.png"
+ },
+ "15": {
+  "stem": "C3-E4_main-kodamas_15_o8-axon-exploded_v01",
+  "jpg": "C3-E4_main-kodamas_15_o8-axon-exploded_v01_web.jpg",
+  "subject": "O-8 (was O-7a) \u00b7 ring islands \u00b7 exploded axon",
+  "src": "C3-E4_main-kodamas_15_o8-axon-exploded_v01.png"
+ },
+ "16": {
+  "stem": "C3-E4_main-kodamas_16_o9-axon-exploded_v01",
+  "jpg": "C3-E4_main-kodamas_16_o9-axon-exploded_v01_web.jpg",
+  "subject": "O-9 (was O-7b) \u00b7 recursive islands \u00b7 exploded axon",
+  "src": "C3-E4_main-kodamas_16_o9-axon-exploded_v01.png"
+ }
+}
