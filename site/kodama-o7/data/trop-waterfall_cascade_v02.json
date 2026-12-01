@@ -1,0 +1,1834 @@
+{
+ "note": "trop waterfall on the O-7 wall, v02, numbers of the built model; metres, true size; the pages draw heights at 2x",
+ "contract": "02_design-contract_v02.md (JSON block)",
+ "wall": {
+  "x0": 61.5,
+  "x1": 106.5,
+  "length": 45.0,
+  "top": 35.46,
+  "toe": 28.31,
+  "height": 7.15
+ },
+ "levels": [
+  {
+   "k": "median",
+   "name": "Median Water 28.30 m (92.8 ft)",
+   "z": 28.31
+  },
+  {
+   "k": "mhw",
+   "name": "Fluvial · Mean High Water (MHW) 28.996 m (95.1 ft)",
+   "z": 29.006
+  },
+  {
+   "k": "minor",
+   "name": "Fluvial · Minor Flood 32.01 m (105.0 ft)",
+   "z": 32.019999999999996
+  }
+ ],
+ "flow_marks": {
+  "dry": 0,
+  "trickle": 0.25,
+  "ribbons": 0.5,
+  "sheets": 0.75,
+  "full": 1.0
+ },
+ "flow_by_texture": {
+  "still basin": [
+   0.05,
+   0.5
+  ],
+  "rills": [
+   0.05,
+   0.4
+  ],
+  "lip-to-lip spill": [
+   0.2,
+   1.0
+  ],
+  "free fall": [
+   0.3,
+   1.0
+  ],
+  "rippled chute": [
+   0.3,
+   0.7
+  ],
+  "stepped cascade": [
+   0.4,
+   1.0
+  ],
+  "smooth sheet": [
+   0.55,
+   0.8
+  ]
+ },
+ "study": {
+  "id": "vena-land-terr--cells-VS02-16__01",
+  "source": "venation lab export, graph.json of the terraces study, issue __01; one window of 71.7 x 21.7 mm, centred, 0.6 m per mm",
+  "scale_m_per_mm": 0.6
+ },
+ "pages": {
+  "O-7a": {
+   "numbers": {
+    "cells": 15,
+    "roles": {
+     "planter": 6,
+     "ledge": 9
+    },
+    "extrusion_m": [
+     0.19,
+     0.55,
+     1.45
+    ],
+    "turn_deg_abs": [
+     3.6,
+     7.2,
+     14.0
+    ],
+    "wall_area_m2": 511.6,
+    "plain_area_m2": 427.9,
+    "plain_share": 0.836,
+    "texture_area_m2": {
+     "smooth sheet": 191.1,
+     "rippled chute": 97.5,
+     "rills": 139.3,
+     "free fall": 67.5,
+     "still basin": 38.7
+    },
+    "curtains": 12,
+    "levels": [
+     30.61,
+     30.92,
+     31.06,
+     31.15,
+     31.38,
+     32.94,
+     33.16,
+     33.31,
+     33.39,
+     33.41,
+     33.51,
+     33.61,
+     33.96,
+     34.32
+    ]
+   },
+   "runs": [
+    {
+     "id": "HT",
+     "texture": "still basin",
+     "sound": "near silent, light lapping"
+    },
+    {
+     "id": "B0-up",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B0-eave",
+     "texture": "free fall",
+     "sound": "mid patter"
+    },
+    {
+     "id": "B0-low",
+     "texture": "rippled chute",
+     "sound": "bright chatter"
+    },
+    {
+     "id": "B1-up",
+     "texture": "rills",
+     "sound": "thin trickle, gurgle"
+    },
+    {
+     "id": "B1-eave",
+     "texture": "free fall",
+     "sound": "low patter, heavier"
+    },
+    {
+     "id": "B1-low",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B2-up",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B2-eave",
+     "texture": "free fall",
+     "sound": "mid patter"
+    },
+    {
+     "id": "B2-low",
+     "texture": "rills",
+     "sound": "thin trickle, quick"
+    },
+    {
+     "id": "B4-up",
+     "texture": "rippled chute",
+     "sound": "bright chatter, long"
+    },
+    {
+     "id": "B4-eave",
+     "texture": "free fall",
+     "sound": "low roar"
+    },
+    {
+     "id": "B4-low",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B5-up",
+     "texture": "rills",
+     "sound": "thin trickle, gurgle"
+    },
+    {
+     "id": "B5-eave",
+     "texture": "free fall",
+     "sound": "light patter"
+    },
+    {
+     "id": "B5-low",
+     "texture": "rippled chute",
+     "sound": "bright chatter, short"
+    },
+    {
+     "id": "B6-up",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B6-eave",
+     "texture": "free fall",
+     "sound": "mid patter"
+    },
+    {
+     "id": "B6-low",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "toe",
+     "texture": "free fall",
+     "sound": "close splash on concrete"
+    }
+   ],
+   "regions": [
+    {
+     "id": "B0-up",
+     "bay": "B0",
+     "n": [
+      -8.0,
+      0.4
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 44.3,
+     "cells_m2": 28.5
+    },
+    {
+     "id": "B0-low",
+     "bay": "B0",
+     "n": [
+      0.4,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "chute",
+     "texture": "rippled chute",
+     "area_m2": 26.6,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B1-up",
+     "bay": "B1",
+     "n": [
+      -8.0,
+      -1.6
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "rills",
+     "texture": "rills",
+     "area_m2": 40.9,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B1-low",
+     "bay": "B1",
+     "n": [
+      -1.6,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 39.7,
+     "cells_m2": 18.9
+    },
+    {
+     "id": "B2-up",
+     "bay": "B2",
+     "n": [
+      -8.0,
+      1.3
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 65.3,
+     "cells_m2": 12.8
+    },
+    {
+     "id": "B2-low",
+     "bay": "B2",
+     "n": [
+      1.3,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "rills",
+     "texture": "rills",
+     "area_m2": 26.0,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B4-up",
+     "bay": "B4",
+     "n": [
+      -8.0,
+      -0.6
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "chute",
+     "texture": "rippled chute",
+     "area_m2": 45.7,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B4-low",
+     "bay": "B4",
+     "n": [
+      -0.6,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 32.4,
+     "cells_m2": 11.0
+    },
+    {
+     "id": "B5-up",
+     "bay": "B5",
+     "n": [
+      -8.0,
+      1.7
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "rills",
+     "texture": "rills",
+     "area_m2": 81.0,
+     "cells_m2": 8.6
+    },
+    {
+     "id": "B5-low",
+     "bay": "B5",
+     "n": [
+      1.7,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "chute",
+     "texture": "rippled chute",
+     "area_m2": 25.2,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B6-up",
+     "bay": "B6",
+     "n": [
+      -8.0,
+      -1.1
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 43.7,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B6-low",
+     "bay": "B6",
+     "n": [
+      -1.1,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 40.9,
+     "cells_m2": 4.0
+    }
+   ],
+   "cells": [
+    {
+     "zone": "pit0",
+     "role": "planter",
+     "u": 3.51,
+     "n": -4.05,
+     "top_z": 33.39,
+     "extrude_m": 0.71,
+     "turn_deg": 9.0,
+     "tilt_deg": 1.0,
+     "area_m2": 18.6,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit0",
+     "role": "ledge",
+     "u": 5.83,
+     "n": -3.14,
+     "top_z": 32.94,
+     "extrude_m": 0.53,
+     "turn_deg": -5.4,
+     "tilt_deg": 1.0,
+     "area_m2": 4.43,
+     "tree": null
+    },
+    {
+     "zone": "pit0",
+     "role": "ledge",
+     "u": 1.72,
+     "n": -5.98,
+     "top_z": 34.32,
+     "extrude_m": 0.5,
+     "turn_deg": -5.4,
+     "tilt_deg": 1.0,
+     "area_m2": 5.43,
+     "tree": null
+    },
+    {
+     "zone": "pit1",
+     "role": "planter",
+     "u": 10.61,
+     "n": 1.4,
+     "top_z": 31.06,
+     "extrude_m": 0.55,
+     "turn_deg": -12.0,
+     "tilt_deg": 0.0,
+     "area_m2": 14.57,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit1",
+     "role": "ledge",
+     "u": 9.16,
+     "n": 3.82,
+     "top_z": 30.61,
+     "extrude_m": 0.42,
+     "turn_deg": 7.2,
+     "tilt_deg": 0.0,
+     "area_m2": 4.38,
+     "tree": null
+    },
+    {
+     "zone": "pit2",
+     "role": "planter",
+     "u": 17.23,
+     "n": -5.49,
+     "top_z": 33.96,
+     "extrude_m": 0.57,
+     "turn_deg": 6.0,
+     "tilt_deg": 2.0,
+     "area_m2": 3.9,
+     "tree": "bw"
+    },
+    {
+     "zone": "pit2",
+     "role": "ledge",
+     "u": 15.34,
+     "n": -4.82,
+     "top_z": 33.51,
+     "extrude_m": 0.5,
+     "turn_deg": -3.6,
+     "tilt_deg": 2.0,
+     "area_m2": 3.71,
+     "tree": null
+    },
+    {
+     "zone": "pit2",
+     "role": "ledge",
+     "u": 17.41,
+     "n": -2.84,
+     "top_z": 33.51,
+     "extrude_m": 1.45,
+     "turn_deg": -3.6,
+     "tilt_deg": 2.0,
+     "area_m2": 5.16,
+     "tree": null
+    },
+    {
+     "zone": "pit3",
+     "role": "planter",
+     "u": 26.14,
+     "n": 2.21,
+     "top_z": 31.15,
+     "extrude_m": 0.84,
+     "turn_deg": -8.0,
+     "tilt_deg": 0.0,
+     "area_m2": 6.48,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit3",
+     "role": "ledge",
+     "u": 26.64,
+     "n": 0.03,
+     "top_z": 30.92,
+     "extrude_m": 0.2,
+     "turn_deg": 4.8,
+     "tilt_deg": 0.0,
+     "area_m2": 4.52,
+     "tree": null
+    },
+    {
+     "zone": "pit4",
+     "role": "planter",
+     "u": 32.14,
+     "n": -4.56,
+     "top_z": 33.61,
+     "extrude_m": 0.8,
+     "turn_deg": 14.0,
+     "tilt_deg": 1.0,
+     "area_m2": 3.3,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit4",
+     "role": "ledge",
+     "u": 33.86,
+     "n": -3.83,
+     "top_z": 33.16,
+     "extrude_m": 0.73,
+     "turn_deg": -8.4,
+     "tilt_deg": 1.0,
+     "area_m2": 2.03,
+     "tree": null
+    },
+    {
+     "zone": "pit4",
+     "role": "ledge",
+     "u": 33.47,
+     "n": -5.27,
+     "top_z": 33.41,
+     "extrude_m": 0.19,
+     "turn_deg": -8.4,
+     "tilt_deg": 1.0,
+     "area_m2": 1.71,
+     "tree": null
+    },
+    {
+     "zone": "pit4",
+     "role": "ledge",
+     "u": 34.69,
+     "n": -5.05,
+     "top_z": 33.31,
+     "extrude_m": 0.2,
+     "turn_deg": -8.4,
+     "tilt_deg": 1.0,
+     "area_m2": 1.55,
+     "tree": null
+    },
+    {
+     "zone": "pit5",
+     "role": "planter",
+     "u": 39.93,
+     "n": 0.56,
+     "top_z": 31.38,
+     "extrude_m": 0.59,
+     "turn_deg": -5.0,
+     "tilt_deg": 0.0,
+     "area_m2": 4.01,
+     "tree": "bw"
+    }
+   ],
+   "textures": [
+    {
+     "name": "free fall",
+     "file": "free-fall",
+     "val": "#ffffff",
+     "area": 67.5,
+     "share": 0.353,
+     "sound": "mid patter"
+    },
+    {
+     "name": "rippled chute",
+     "file": "rippled-chute",
+     "val": "#bdbdbd",
+     "area": 97.5,
+     "share": 0.51,
+     "sound": "bright chatter"
+    },
+    {
+     "name": "rills",
+     "file": "rills",
+     "val": "#f0f0f0",
+     "area": 139.3,
+     "share": 0.729,
+     "sound": "thin trickle, gurgle"
+    },
+    {
+     "name": "smooth sheet",
+     "file": "smooth-sheet",
+     "val": "#9a9a9a",
+     "area": 191.1,
+     "share": 1.0,
+     "sound": "soft even hiss"
+    },
+    {
+     "name": "still basin",
+     "file": "still-basin",
+     "val": "#ffffff",
+     "area": 38.7,
+     "share": 0.203,
+     "sound": "near silent, light lapping"
+    }
+   ]
+  },
+  "O-7b": {
+   "numbers": {
+    "cells": 43,
+    "roles": {
+     "planter": 8,
+     "ledge": 5,
+     "landing": 17,
+     "basin": 13
+    },
+    "extrusion_m": [
+     0.05,
+     0.76,
+     1.86
+    ],
+    "turn_deg_abs": [
+     0.5,
+     5.9,
+     14.0
+    ],
+    "wall_area_m2": 511.6,
+    "plain_area_m2": 196.4,
+    "plain_share": 0.384,
+    "texture_area_m2": {
+     "smooth sheet": 46.5,
+     "rippled chute": 51.3,
+     "rills": 98.6,
+     "stepped cascade": 26.0,
+     "free fall": 47.8,
+     "lip-to-lip spill": 10.9,
+     "still basin": 85.1
+    },
+    "curtains": 26,
+    "levels": [
+     30.65,
+     31.1,
+     31.65,
+     31.95,
+     31.96,
+     32.16,
+     32.46,
+     32.8,
+     32.94,
+     33.16,
+     33.21,
+     33.39,
+     33.56,
+     33.61,
+     33.65,
+     34.34,
+     34.5,
+     35.21,
+     35.42,
+     35.7,
+     35.76
+    ]
+   },
+   "runs": [
+    {
+     "id": "HT",
+     "texture": "still basin",
+     "sound": "near silent, light lapping"
+    },
+    {
+     "id": "B0-up",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B0-eave",
+     "texture": "free fall",
+     "sound": "mid patter"
+    },
+    {
+     "id": "B0-low",
+     "texture": "rippled chute",
+     "sound": "bright chatter"
+    },
+    {
+     "id": "B1-stack",
+     "texture": "lip-to-lip spill",
+     "sound": "mid splash, many small plunks"
+    },
+    {
+     "id": "B2w-rills",
+     "texture": "rills",
+     "sound": "thin trickle, gurgle, long"
+    },
+    {
+     "id": "B2e-blocks",
+     "texture": "free fall",
+     "sound": "low roar, the loudest"
+    },
+    {
+     "id": "B4-pools",
+     "texture": "still basin",
+     "sound": "near silent, faint brim sheet"
+    },
+    {
+     "id": "B4-steps",
+     "texture": "stepped cascade",
+     "sound": "bright rush, white noise"
+    },
+    {
+     "id": "B5-up",
+     "texture": "rills",
+     "sound": "thin trickle, gurgle"
+    },
+    {
+     "id": "B5-eave",
+     "texture": "free fall",
+     "sound": "light patter"
+    },
+    {
+     "id": "B5-low",
+     "texture": "smooth sheet",
+     "sound": "soft even hiss"
+    },
+    {
+     "id": "B6w-up",
+     "texture": "lip-to-lip spill",
+     "sound": "mid splash, slow"
+    },
+    {
+     "id": "B6w-fall",
+     "texture": "free fall",
+     "sound": "low roar"
+    },
+    {
+     "id": "B6w-low",
+     "texture": "lip-to-lip spill",
+     "sound": "mid splash, close"
+    },
+    {
+     "id": "B6e-chute",
+     "texture": "rippled chute",
+     "sound": "bright chatter, long"
+    },
+    {
+     "id": "toe",
+     "texture": "free fall",
+     "sound": "close splash on concrete"
+    }
+   ],
+   "regions": [
+    {
+     "id": "B0-up",
+     "bay": "B0",
+     "n": [
+      -8.0,
+      0.4
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 44.3,
+     "cells_m2": 23.0
+    },
+    {
+     "id": "B0-low",
+     "bay": "B0",
+     "n": [
+      0.4,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "chute",
+     "texture": "rippled chute",
+     "area_m2": 26.6,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B1-up",
+     "bay": "B1",
+     "n": [
+      -8.0,
+      -1.6
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 40.9,
+     "cells_m2": 27.6
+    },
+    {
+     "id": "B1-low",
+     "bay": "B1",
+     "n": [
+      -1.6,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 39.7,
+     "cells_m2": 18.9
+    },
+    {
+     "id": "B2w-rills",
+     "bay": "B2",
+     "n": [
+      -8.0,
+      5.0
+     ],
+     "u": [
+      null,
+      15.2
+     ],
+     "carve": "rills",
+     "texture": "rills",
+     "area_m2": 23.0,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B2e-up",
+     "bay": "B2",
+     "n": [
+      -8.0,
+      1.3
+     ],
+     "u": [
+      15.2,
+      null
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 48.7,
+     "cells_m2": 38.7
+    },
+    {
+     "id": "B2e-low",
+     "bay": "B2",
+     "n": [
+      1.3,
+      5.0
+     ],
+     "u": [
+      15.2,
+      null
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 19.7,
+     "cells_m2": 13.3
+    },
+    {
+     "id": "B4-up",
+     "bay": "B4",
+     "n": [
+      -8.0,
+      -0.6
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 45.7,
+     "cells_m2": 32.0
+    },
+    {
+     "id": "B4-steps",
+     "bay": "B4",
+     "n": [
+      -0.6,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "steps",
+     "texture": "stepped cascade",
+     "area_m2": 32.4,
+     "cells_m2": 6.5
+    },
+    {
+     "id": "B5-up",
+     "bay": "B5",
+     "n": [
+      -8.0,
+      1.7
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "rills",
+     "texture": "rills",
+     "area_m2": 81.0,
+     "cells_m2": 5.3
+    },
+    {
+     "id": "B5-low",
+     "bay": "B5",
+     "n": [
+      1.7,
+      5.0
+     ],
+     "u": [
+      null,
+      null
+     ],
+     "carve": "smooth",
+     "texture": "smooth sheet",
+     "area_m2": 25.2,
+     "cells_m2": 0.0
+    },
+    {
+     "id": "B6w-up",
+     "bay": "B6",
+     "n": [
+      -8.0,
+      -1.1
+     ],
+     "u": [
+      null,
+      41.8
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 29.8,
+     "cells_m2": 21.3
+    },
+    {
+     "id": "B6w-low",
+     "bay": "B6",
+     "n": [
+      -1.1,
+      5.0
+     ],
+     "u": [
+      null,
+      41.8
+     ],
+     "carve": "dry",
+     "texture": null,
+     "area_m2": 30.1,
+     "cells_m2": 21.6
+    },
+    {
+     "id": "B6e-chute",
+     "bay": "B6",
+     "n": [
+      -8.0,
+      5.0
+     ],
+     "u": [
+      41.8,
+      null
+     ],
+     "carve": "chute",
+     "texture": "rippled chute",
+     "area_m2": 24.6,
+     "cells_m2": 0.0
+    }
+   ],
+   "cells": [
+    {
+     "zone": "pit0",
+     "role": "planter",
+     "u": 3.51,
+     "n": -4.05,
+     "top_z": 33.39,
+     "extrude_m": 0.71,
+     "turn_deg": 9.0,
+     "tilt_deg": 1.0,
+     "area_m2": 18.6,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit0",
+     "role": "ledge",
+     "u": 5.83,
+     "n": -3.14,
+     "top_z": 32.94,
+     "extrude_m": 0.53,
+     "turn_deg": -5.4,
+     "tilt_deg": 1.0,
+     "area_m2": 4.43,
+     "tree": null
+    },
+    {
+     "zone": "Z-B1",
+     "role": "planter",
+     "u": 10.61,
+     "n": 1.4,
+     "top_z": 31.1,
+     "extrude_m": 0.59,
+     "turn_deg": -12.0,
+     "tilt_deg": 0.0,
+     "area_m2": 14.57,
+     "tree": "wil"
+    },
+    {
+     "zone": "Z-B1",
+     "role": "ledge",
+     "u": 9.16,
+     "n": 3.82,
+     "top_z": 30.65,
+     "extrude_m": 0.47,
+     "turn_deg": 7.2,
+     "tilt_deg": 0.0,
+     "area_m2": 4.38,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "planter",
+     "u": 17.23,
+     "n": -5.49,
+     "top_z": 33.65,
+     "extrude_m": 0.26,
+     "turn_deg": 6.0,
+     "tilt_deg": 2.0,
+     "area_m2": 3.9,
+     "tree": "bw"
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "ledge",
+     "u": 15.8,
+     "n": -4.67,
+     "top_z": 33.21,
+     "extrude_m": 0.3,
+     "turn_deg": -3.6,
+     "tilt_deg": 2.0,
+     "area_m2": 2.06,
+     "tree": null
+    },
+    {
+     "zone": "pit3",
+     "role": "planter",
+     "u": 26.14,
+     "n": 2.21,
+     "top_z": 32.46,
+     "extrude_m": 0.9,
+     "turn_deg": -8.0,
+     "tilt_deg": 0.0,
+     "area_m2": 6.48,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit4",
+     "role": "planter",
+     "u": 32.14,
+     "n": -4.56,
+     "top_z": 33.61,
+     "extrude_m": 0.8,
+     "turn_deg": 14.0,
+     "tilt_deg": 1.0,
+     "area_m2": 3.3,
+     "tree": "wil"
+    },
+    {
+     "zone": "pit4",
+     "role": "ledge",
+     "u": 33.86,
+     "n": -3.83,
+     "top_z": 33.16,
+     "extrude_m": 0.73,
+     "turn_deg": -8.4,
+     "tilt_deg": 1.0,
+     "area_m2": 2.03,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "planter",
+     "u": 39.93,
+     "n": 0.56,
+     "top_z": 31.1,
+     "extrude_m": 0.3,
+     "turn_deg": -5.0,
+     "tilt_deg": 0.0,
+     "area_m2": 4.01,
+     "tree": "bw"
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "ledge",
+     "u": 41.32,
+     "n": -0.11,
+     "top_z": 31.96,
+     "extrude_m": 0.95,
+     "turn_deg": 3.0,
+     "tilt_deg": 0.0,
+     "area_m2": 1.88,
+     "tree": null
+    },
+    {
+     "zone": "Z-B1",
+     "role": "landing",
+     "u": 11.95,
+     "n": -1.81,
+     "top_z": 33.65,
+     "extrude_m": 0.76,
+     "turn_deg": -7.7,
+     "tilt_deg": 0.3,
+     "area_m2": 8.99,
+     "tree": null
+    },
+    {
+     "zone": "Z-B1",
+     "role": "basin",
+     "u": 11.43,
+     "n": -5.09,
+     "top_z": 34.5,
+     "extrude_m": 0.94,
+     "turn_deg": 7.1,
+     "tilt_deg": 0.0,
+     "area_m2": 8.77,
+     "tree": null
+    },
+    {
+     "zone": "Z-B1",
+     "role": "basin",
+     "u": 8.56,
+     "n": -6.72,
+     "top_z": 34.5,
+     "extrude_m": 0.07,
+     "turn_deg": -5.6,
+     "tilt_deg": 0.0,
+     "area_m2": 9.86,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "basin",
+     "u": 17.41,
+     "n": -2.84,
+     "top_z": 33.65,
+     "extrude_m": 1.58,
+     "turn_deg": -5.6,
+     "tilt_deg": 0.0,
+     "area_m2": 5.16,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "basin",
+     "u": 15.77,
+     "n": -1.93,
+     "top_z": 33.65,
+     "extrude_m": 1.86,
+     "turn_deg": 1.1,
+     "tilt_deg": 0.0,
+     "area_m2": 2.97,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "basin",
+     "u": 17.73,
+     "n": 3.88,
+     "top_z": 31.95,
+     "extrude_m": 1.85,
+     "turn_deg": 3.5,
+     "tilt_deg": 0.0,
+     "area_m2": 7.04,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 19.32,
+     "n": -0.9,
+     "top_z": 31.65,
+     "extrude_m": 0.05,
+     "turn_deg": 4.3,
+     "tilt_deg": 0.0,
+     "area_m2": 4.8,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 18.97,
+     "n": 2.05,
+     "top_z": 31.65,
+     "extrude_m": 1.48,
+     "turn_deg": 12.3,
+     "tilt_deg": 1.7,
+     "area_m2": 6.28,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 18.85,
+     "n": -6.21,
+     "top_z": 34.34,
+     "extrude_m": 0.41,
+     "turn_deg": -6.9,
+     "tilt_deg": 1.7,
+     "area_m2": 4.65,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "basin",
+     "u": 17.02,
+     "n": 0.37,
+     "top_z": 31.95,
+     "extrude_m": 0.58,
+     "turn_deg": 7.4,
+     "tilt_deg": 0.0,
+     "area_m2": 7.06,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 19.51,
+     "n": -3.54,
+     "top_z": 33.56,
+     "extrude_m": 1.13,
+     "turn_deg": 3.8,
+     "tilt_deg": 1.9,
+     "area_m2": 4.45,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 18.97,
+     "n": -7.51,
+     "top_z": 35.76,
+     "extrude_m": 0.76,
+     "turn_deg": -7.5,
+     "tilt_deg": 1.0,
+     "area_m2": 1.74,
+     "tree": null
+    },
+    {
+     "zone": "Z-B2e",
+     "role": "landing",
+     "u": 15.82,
+     "n": -6.91,
+     "top_z": 35.21,
+     "extrude_m": 0.77,
+     "turn_deg": 6.9,
+     "tilt_deg": 1.0,
+     "area_m2": 1.92,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 25.74,
+     "n": -4.72,
+     "top_z": 33.65,
+     "extrude_m": 0.38,
+     "turn_deg": 3.9,
+     "tilt_deg": 0.5,
+     "area_m2": 5.99,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 24.56,
+     "n": -2.7,
+     "top_z": 33.65,
+     "extrude_m": 0.99,
+     "turn_deg": -1.4,
+     "tilt_deg": 0.8,
+     "area_m2": 4.65,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "basin",
+     "u": 27.12,
+     "n": -2.21,
+     "top_z": 32.8,
+     "extrude_m": 0.2,
+     "turn_deg": -0.5,
+     "tilt_deg": 0.0,
+     "area_m2": 4.96,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 27.18,
+     "n": -6.85,
+     "top_z": 35.42,
+     "extrude_m": 0.92,
+     "turn_deg": 5.9,
+     "tilt_deg": 0.4,
+     "area_m2": 4.62,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 27.84,
+     "n": -4.63,
+     "top_z": 33.65,
+     "extrude_m": 0.33,
+     "turn_deg": -4.0,
+     "tilt_deg": 0.8,
+     "area_m2": 2.65,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 23.93,
+     "n": -6.66,
+     "top_z": 34.5,
+     "extrude_m": 0.12,
+     "turn_deg": -3.1,
+     "tilt_deg": 0.3,
+     "area_m2": 6.21,
+     "tree": null
+    },
+    {
+     "zone": "Z-B4up",
+     "role": "landing",
+     "u": 23.22,
+     "n": -4.25,
+     "top_z": 33.56,
+     "extrude_m": 0.38,
+     "turn_deg": 0.9,
+     "tilt_deg": 0.9,
+     "area_m2": 2.9,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "landing",
+     "u": 40.31,
+     "n": -1.85,
+     "top_z": 33.65,
+     "extrude_m": 0.89,
+     "turn_deg": 6.8,
+     "tilt_deg": 0.5,
+     "area_m2": 3.65,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "landing",
+     "u": 38.1,
+     "n": -3.59,
+     "top_z": 33.65,
+     "extrude_m": 0.51,
+     "turn_deg": 0.7,
+     "tilt_deg": 1.5,
+     "area_m2": 1.61,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 38.34,
+     "n": -2.23,
+     "top_z": 33.65,
+     "extrude_m": 0.77,
+     "turn_deg": 5.1,
+     "tilt_deg": 0.0,
+     "area_m2": 1.78,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 39.45,
+     "n": 2.68,
+     "top_z": 31.1,
+     "extrude_m": 0.78,
+     "turn_deg": -1.6,
+     "tilt_deg": 0.0,
+     "area_m2": 5.22,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "landing",
+     "u": 38.42,
+     "n": -0.68,
+     "top_z": 32.16,
+     "extrude_m": 0.91,
+     "turn_deg": -1.3,
+     "tilt_deg": 2.0,
+     "area_m2": 2.58,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "planter",
+     "u": 37.72,
+     "n": 1.14,
+     "top_z": 31.1,
+     "extrude_m": 0.36,
+     "turn_deg": 4.0,
+     "tilt_deg": 1.0,
+     "area_m2": 3.28,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 39.3,
+     "n": -3.77,
+     "top_z": 33.65,
+     "extrude_m": 0.53,
+     "turn_deg": 11.9,
+     "tilt_deg": 0.0,
+     "area_m2": 2.65,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "planter",
+     "u": 37.72,
+     "n": 3.95,
+     "top_z": 31.1,
+     "extrude_m": 0.89,
+     "turn_deg": -10.4,
+     "tilt_deg": 1.3,
+     "area_m2": 4.59,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 38.12,
+     "n": -5.26,
+     "top_z": 34.5,
+     "extrude_m": 0.77,
+     "turn_deg": 9.0,
+     "tilt_deg": 0.0,
+     "area_m2": 1.56,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 40.99,
+     "n": -4.13,
+     "top_z": 34.5,
+     "extrude_m": 1.3,
+     "turn_deg": -9.7,
+     "tilt_deg": 0.0,
+     "area_m2": 3.39,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "basin",
+     "u": 38.06,
+     "n": -7.08,
+     "top_z": 35.7,
+     "extrude_m": 0.94,
+     "turn_deg": -10.3,
+     "tilt_deg": 0.0,
+     "area_m2": 2.02,
+     "tree": null
+    },
+    {
+     "zone": "Z-B6w",
+     "role": "landing",
+     "u": 39.69,
+     "n": -5.99,
+     "top_z": 34.5,
+     "extrude_m": 0.5,
+     "turn_deg": 6.6,
+     "tilt_deg": 1.7,
+     "area_m2": 4.6,
+     "tree": null
+    }
+   ],
+   "textures": [
+    {
+     "name": "free fall",
+     "file": "free-fall",
+     "val": "#ffffff",
+     "area": 47.8,
+     "share": 0.485,
+     "sound": "mid patter"
+    },
+    {
+     "name": "lip-to-lip spill",
+     "file": "lip-to-lip-spill",
+     "val": "#e6e6e6",
+     "area": 10.9,
+     "share": 0.111,
+     "sound": "mid splash, many small plunks"
+    },
+    {
+     "name": "stepped cascade",
+     "file": "stepped-cascade",
+     "val": "#cfcfcf",
+     "area": 26.0,
+     "share": 0.264,
+     "sound": "bright rush, white noise"
+    },
+    {
+     "name": "rippled chute",
+     "file": "rippled-chute",
+     "val": "#bdbdbd",
+     "area": 51.3,
+     "share": 0.52,
+     "sound": "bright chatter"
+    },
+    {
+     "name": "rills",
+     "file": "rills",
+     "val": "#f0f0f0",
+     "area": 98.6,
+     "share": 1.0,
+     "sound": "thin trickle, gurgle, long"
+    },
+    {
+     "name": "smooth sheet",
+     "file": "smooth-sheet",
+     "val": "#9a9a9a",
+     "area": 46.5,
+     "share": 0.472,
+     "sound": "soft even hiss"
+    },
+    {
+     "name": "still basin",
+     "file": "still-basin",
+     "val": "#ffffff",
+     "area": 85.1,
+     "share": 0.863,
+     "sound": "near silent, light lapping"
+    }
+   ]
+  }
+ },
+ "skywalk_side": {
+  "type": "snake",
+  "start": [
+   58.0,
+   32.0
+  ],
+  "end": [
+   58.0,
+   55.3
+  ],
+  "length_m": 45.9,
+  "deck_width_m": 2.2,
+  "rest_width_m": 4.1,
+  "start_z": 36.45,
+  "end_z": 33.43,
+  "height_above_median_m": 5.12,
+  "clear_above_minor_flood_m": 1.11,
+  "slope": "1 in 12 on the sloped runs (36.2 m), level rests 2 x 3.2 m, level first 1.5 m and last 2.5 m",
+  "overall_slope": "1 in 15.2",
+  "supports": [
+   {
+    "at_m": 9.3,
+    "x": 63.6,
+    "ly": 37.1,
+    "u": 2.1,
+    "n": -2.9,
+    "base_z": {
+     "O-7a": 33.39,
+     "O-7b": 33.39
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 18.5,
+    "x": 55.2,
+    "ly": 40.9,
+    "u": -6.3,
+    "n": 0.4,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 26.5,
+    "x": 54.1,
+    "ly": 45.9,
+    "u": -7.4,
+    "n": 5.3,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 35.0,
+    "x": 61.9,
+    "ly": 49.2,
+    "u": 0.4,
+    "n": 9.1,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 42.2,
+    "x": 61.2,
+    "ly": 53.7,
+    "u": -0.3,
+    "n": 13.6,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   }
+  ],
+  "rail_height_m": 1.1,
+  "section_x": 64.2,
+  "x_range": [
+   51.7,
+   64.3
+  ],
+  "length_over_cascade_m": 5.2,
+  "amplitude_m": 6.3,
+  "gap_to_islands_m": {
+   "O-7a": 2.2,
+   "O-7b": 1.2
+  }
+ },
+ "skywalk_middle": {
+  "type": "snake",
+  "start": [
+   84.0,
+   28.2
+  ],
+  "end": [
+   84.0,
+   54.1
+  ],
+  "length_m": 45.9,
+  "deck_width_m": 2.2,
+  "rest_width_m": 4.1,
+  "start_z": 36.45,
+  "end_z": 33.43,
+  "height_above_median_m": 5.12,
+  "clear_above_minor_flood_m": 1.11,
+  "slope": "1 in 12 on the sloped runs (36.2 m), level rests 2 x 3.2 m, level first 1.5 m and last 2.5 m",
+  "overall_slope": "1 in 15.2",
+  "supports": [
+   {
+    "at_m": 10.1,
+    "x": 88.8,
+    "ly": 34.2,
+    "u": 27.3,
+    "n": -4.0,
+    "base_z": {
+     "O-7a": 33.04,
+     "O-7b": 33.65
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 20.1,
+    "x": 79.9,
+    "ly": 38.9,
+    "u": 18.4,
+    "n": 0.0,
+    "base_z": {
+     "O-7a": 31.42,
+     "O-7b": 31.65
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 29.0,
+    "x": 82.3,
+    "ly": 44.6,
+    "u": 20.8,
+    "n": 6.0,
+    "base_z": {
+     "O-7a": 29.75,
+     "O-7b": 29.75
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 36.6,
+    "x": 89.1,
+    "ly": 48.2,
+    "u": 27.6,
+    "n": 10.0,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   },
+   {
+    "at_m": 42.2,
+    "x": 87.1,
+    "ly": 52.2,
+    "u": 25.6,
+    "n": 13.8,
+    "base_z": {
+     "O-7a": null,
+     "O-7b": null
+    },
+    "type": "flared column"
+   }
+  ],
+  "rail_height_m": 1.1,
+  "section_x": 89.9,
+  "x_range": [
+   78.0,
+   90.0
+  ],
+  "length_over_cascade_m": 23.7,
+  "amplitude_m": 6.0,
+  "gap_to_islands_m": {
+   "O-7a": 3.4,
+   "O-7b": 2.4
+  }
+ },
+ "shore_slabs": [
+  {
+   "u": 17.39,
+   "n": 8.37,
+   "top_z": 29.35,
+   "area_m2": 9.19
+  },
+  {
+   "u": 25.91,
+   "n": 8.64,
+   "top_z": 28.95,
+   "area_m2": 5.27
+  },
+  {
+   "u": 21.81,
+   "n": 9.88,
+   "top_z": 28.95,
+   "area_m2": 6.36
+  },
+  {
+   "u": 23.9,
+   "n": 10.37,
+   "top_z": 28.56,
+   "area_m2": 4.83
+  },
+  {
+   "u": 19.35,
+   "n": 10.64,
+   "top_z": 28.56,
+   "area_m2": 7.55
+  }
+ ],
+ "toe_apron": {
+  "z": 29.75,
+  "n": [
+   5.0,
+   6.5
+  ],
+  "u": [
+   1.0,
+   44.0
+  ]
+ },
+ "stair": {
+  "risers": 33,
+  "riser": 0.173,
+  "tread": 0.32,
+  "landings": 2,
+  "top": 35.46,
+  "foot": 29.75,
+  "handrail": "both sides, 0.9 m above the nosings"
+ },
+ "new_water_line": {
+  "label": "proposed new line",
+  "taps": "108 in interceptor (city sewer mains layer, facility 5943), nearest mapped line, 57.3 m from the wall centre",
+  "length_m": 45.5
+ },
+ "material": {
+  "label": "cast concrete or biocrete",
+  "source": "source: project biomaterials notes v04 (DumoLab publications): biocement edges and weir lips, experimental"
+ }
+}

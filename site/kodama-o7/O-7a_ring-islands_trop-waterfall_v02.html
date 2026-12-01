@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>O-7a ring islands, trop waterfall (v02)</title>
+<script src="C3-E3_ls_kodama-lib_v18.js"></script>
+<style>
+:root{--bg:#0a0a0b;--panel:#121215;--line:#2a2a31;--ink:#ffffff;--mute:#a8a8a2;--on:#c4f53c;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:14px;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%}
+#bar{flex:0 0 auto;padding:6px 10px;border-bottom:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;gap:5px}
+.row{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.gh{flex:0 0 62px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+#id{font-size:19px;font-weight:600;margin-right:14px}
+#bar a{color:var(--ink);font-size:13px;margin-right:12px}#bar a:hover{color:var(--on)}
+button{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:transparent;border:1px solid #55555f;padding:4px 8px;min-height:28px;cursor:pointer;border-radius:0}
+button:hover{border-color:var(--on)}
+button.on{background:var(--on);border-color:var(--on);color:#000}
+#flow{width:260px;accent-color:#c4f53c;height:22px}
+.fmk{display:flex;gap:4px}.fv{min-width:72px;font-size:13px;color:var(--mute)}
+button.snd{margin-left:10px}
+#main{flex:1 1 auto;display:flex;min-height:0}
+#stage{flex:1 1 auto;position:relative;min-width:0;overflow:hidden;touch-action:none;background:#07090e}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#ov{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#cap{position:absolute;left:10px;bottom:8px;max-width:calc(100% - 20px);font-size:16px;background:rgba(7,9,14,.82);padding:3px 8px;pointer-events:none}
+#sb{position:absolute;left:10px;bottom:42px;font-size:16px;background:rgba(7,9,14,.82);padding:4px 8px;pointer-events:none;display:none}#sbl{height:8px;border:2px solid #fff;border-top:0;margin-bottom:3px}
+.xl.pl{font-weight:400;font-size:16px}
+.xl.tl{font-size:15px;font-weight:600;border-left:0;padding:0 4px;background:rgba(7,9,14,.9);transform:translate(-50%,-50%) rotate(-90deg);transform-origin:50% 50%}
+html.big .xl.tl{font-size:24px}
+#lead{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#north{position:absolute;right:12px;top:10px;width:60px;height:60px;pointer-events:none}
+#sn{position:absolute;left:0;right:0;top:10px;pointer-events:none;font-size:22px;font-weight:600}
+#sn span{position:absolute;top:0;background:rgba(7,9,14,.82);padding:0 8px}#sn .s{left:14px}#sn .n{right:84px}
+#exr{position:absolute;left:10px;top:10px;display:none;gap:8px;align-items:center;background:rgba(7,9,14,.82);padding:4px 8px;font-size:14px}
+#ex{width:180px;accent-color:#c4f53c}
+.xl{position:absolute;font-size:16px;font-weight:600;white-space:nowrap;background:rgba(7,9,14,.82);padding:1px 6px;border-left:3px solid var(--on);transform:translateY(-50%)}
+#layers{flex:0 0 330px;overflow:auto;border-left:1px solid var(--line);background:var(--panel);padding:8px 10px 14px}
+.ph{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:2px 0 6px}.ph.k2{margin-top:14px}
+.pb{display:flex;gap:6px;margin-bottom:8px}
+.lr{display:grid;grid-template-columns:18px 26px 1fr;gap:2px 7px;align-items:center;padding:4px 0;border-top:1px solid var(--line);cursor:pointer;font-size:14px}
+.lr.kk{grid-template-columns:42px 1fr;cursor:default;font-size:13px}.lr.kk .ls{grid-column:2}
+.lr input{margin:0;width:16px;height:16px;accent-color:#c4f53c}
+.sw{display:block;width:26px;height:14px;background:var(--c);border:1px solid #6a6a74}
+.sw.ln{height:0;border:0;border-top:3px solid var(--c);background:none}
+.sw.dash{height:0;border:0;border-top:3px dashed var(--c);background:none}
+.sw.dot{height:0;border:0;border-top:3px dotted var(--c);background:none}
+.sw.ln3{height:14px;border:0;background:linear-gradient(var(--c),var(--c)) 0 1px/100% 2px no-repeat,repeating-linear-gradient(90deg,#9FC8F0 0 6px,transparent 6px 10px) 0 6px/100% 2px no-repeat,repeating-linear-gradient(90deg,#5f8fd0 0 2px,transparent 2px 5px) 0 11px/100% 2px no-repeat}
+.sw.cell{background:#8d8679;border:2px solid var(--c)}
+.sw.tex{background:repeating-linear-gradient(90deg,var(--c) 0 2px,transparent 2px 6px);border:1px solid var(--c)}
+.tsw{display:block;background:#07090e}
+.ls{grid-column:3;font-size:12px;color:var(--mute);line-height:1.25}
+.nt{font-size:12px;color:var(--mute);margin-top:8px;line-height:1.3}
+html.still #bar,html.still #layers,html.still #exr{display:none!important}
+html.big #cap,html.big .xl,html.big #sb{font-size:34px}html.big #sn{font-size:44px}html.big #sbl{height:14px;border-width:4px}html.big #sb{bottom:130px}html.big #north{width:110px;height:110px}
+@media (max-width:900px){#layers{flex-basis:240px}#flow{width:160px}}
+</style>
+</head>
+<body>
+<div id="app">
+<div id="bar">
+<div class="row"><span id="id">O-7a · ring islands · trop waterfall · v02</span><a href="index.html">O-7 waterfall, both versions</a><a href="O-7b_recursive-islands_trop-waterfall_v02.html">O-7b</a></div>
+<div class="row"><span class="gh">View</span><span class="row" id="views"></span></div>
+<div class="row"><span class="gh">River</span><span class="row" id="levels"></span></div>
+<div class="row"><span class="gh">Flow</span><span class="row" id="flowr"></span></div>
+</div>
+<div id="main">
+<div id="stage"><canvas id="cv"></canvas><svg id="lead" aria-hidden="true"></svg><div id="ov"></div>
+<div id="exr"><span>assembled</span><input id="ex" type="range" min="0" max="1" step="0.01" value="1" aria-label="Assembled to exploded"><span>exploded</span></div>
+<div id="sn"><span class="s">S</span><span class="n">N</span></div>
+<svg id="north" viewBox="0 0 60 60" aria-label="North arrow"><g id="nar"><line x1="30" y1="50" x2="30" y2="14" stroke="#fff" stroke-width="2.5"/><path d="M30 6 L23 20 L37 20 Z" fill="#fff"/></g><text x="52" y="58" font-size="15" font-family="IBM Plex Mono,monospace" font-weight="600" fill="#fff" text-anchor="middle">N</text></svg>
+<div id="sb"><div id="sbl"></div><span id="sbt"></span></div>
+<div id="cap"></div></div>
+<div id="layers"></div>
+</div>
+</div>
+<script>window.TW_CFG={id:"O-7a",overlook:"sk_side"};</script>
+<script src="data/trop-waterfall_base_O-7a_v02.js"></script>
+<script src="data/trop-waterfall_cascade_O-7a_v02.js"></script>
+<script src="data/trop-waterfall_skywalk-snake-side_v02.js"></script>
+<script src="data/trop-waterfall_skywalk-snake-middle_v02.js"></script>
+<script src="trop-waterfall_viewer_v02.js"></script>
+</body>
+</html>
