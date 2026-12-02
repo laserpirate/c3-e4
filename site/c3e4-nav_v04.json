@@ -68,60 +68,78 @@
       "page": "kodamas/index.html",
       "tree": "Design · Observatory kodama pages",
       "desc": "Kodama pages of the main Observatories, the O-7 waterfall demos and the Venation landforms viewer.",
-      "image": "main-kodamas/img/prints_contact-sheet_v02.jpg",
+      "image": "main-kodamas/img/prints_contact-sheet_v03.jpg",
       "categories": [
         {
           "name": "Main Kodamas",
           "items": [
             {
-              "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
-              "version": "v19c",
+              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html",
+              "version": "v19d",
               "status": "live",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "frame": true,
-              "short": "O-3 with O-6"
+              "short": "O-3 · O-6"
             },
             {
-              "title": "O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19c.html",
-              "version": "v19c",
+              "title": "Observatory O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
+              "version": "v19d",
               "status": "live",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "frame": true,
               "short": "O-5"
             },
             {
-              "title": "O-8 (was O-7a) ring islands",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19c.html",
-              "version": "v19c",
+              "title": "Observatory O-8 Ring Island Waterfalls",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19d.html",
+              "version": "v19d",
               "status": "live",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "frame": true,
-              "short": "O-8 (was O-7a)"
+              "short": "O-8"
             },
             {
-              "title": "O-9 (was O-7b) recursive islands",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19c.html",
-              "version": "v19c",
+              "title": "Observatory O-9 Recursive Waterfalls",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19d.html",
+              "version": "v19d",
               "status": "live",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "frame": true,
-              "short": "O-9 (was O-7b)"
+              "short": "O-9"
+            },
+            {
+              "title": "O-3 · O-6 · O-9 · O-8 · O-5",
+              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19d.html",
+              "version": "v19d",
+              "status": "live",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-3 · O-6 · O-9 · O-8 · O-5"
             },
             {
               "title": "Progress page",
               "href": "main-kodamas/index.html",
               "version": "",
               "status": "live",
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "frame": true
+            },
+            {
+              "title": "Arch D prints, issue 3 (zip, 42 MB)",
+              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v03-1352/C3-E4_main-kodamas_prints-archD_v03_posted-1352.zip",
+              "version": "v03",
+              "status": "live",
+              "date": "2026-12-02",
+              "frame": false,
+              "short": "Prints, issue 3 (zip)"
             },
             {
               "title": "Arch D prints, issue 2 (zip, 42 MB)",
               "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v02-0323/C3-E4_main-kodamas_prints-archD_v02_posted-0323.zip",
-              "version": "",
-              "status": "live",
+              "version": "v02",
+              "status": "earlier",
               "date": "2026-12-01",
               "frame": false,
               "short": "Prints, issue 2 (zip)"
@@ -137,6 +155,42 @@
             }
           ],
           "earlier": [
+            {
+              "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
+              "version": "v19c",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-3 with O-6"
+            },
+            {
+              "title": "O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19c.html",
+              "version": "v19c",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-5"
+            },
+            {
+              "title": "O-8 (was O-7a) ring islands",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19c.html",
+              "version": "v19c",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-8 (was O-7a)"
+            },
+            {
+              "title": "O-9 (was O-7b) recursive islands",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19c.html",
+              "version": "v19c",
+              "status": "earlier",
+              "date": "2026-12-01",
+              "frame": true,
+              "short": "O-9 (was O-7b)"
+            },
             {
               "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
               "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19b.html",
@@ -432,8 +486,8 @@
   },
   "newest": {
     "project": "kodamas",
-    "title": "Main Kodamas, kodama pages v19c",
-    "date": "1 Dec 2026",
-    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html"
+    "title": "Main Kodamas, kodama pages v19d",
+    "date": "2 Dec 2026",
+    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html"
   }
 }
