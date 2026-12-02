@@ -84,8 +84,8 @@
             },
             {
               "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
-              "version": "v19d",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19e.html",
+              "version": "v19e",
               "status": "live",
               "date": "2026-12-02",
               "frame": true,
@@ -155,6 +155,15 @@
             }
           ],
           "earlier": [
+            {
+              "title": "Observatory O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
+              "version": "v19d",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-5"
+            },
             {
               "title": "O-3 Sky Mirrors with O-6 Exuvial Reed Fields",
               "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
