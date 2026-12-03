@@ -10,3 +10,4 @@
 8. Any page can join the look by loading `c3e4-ui_v04.css` and `c3e4-shell_v04.js` and copying the `<header class="c4-bar">` block; the menu links are plain anchors.
 9. `newest`: the one entry shown under "Newest" on the home page.
 10. Not here: browser storage, analytics, outside fonts or scripts. Every page keeps `noindex,nofollow`; there is no sitemap.xml.
+11. From builder v05 (`00_src/C3-E4_vk_site-build_v05.py`, 3 Dec 2026): optional item key `fold` (`true`: the framed page opens with the side menu folded and no title strip, for kodama pages); every framed page loads `c3e4-view_v05.js` and its frame allows full screen. Run the builder after every change to this file.
