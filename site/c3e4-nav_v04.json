@@ -102,53 +102,53 @@
             },
             {
               "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html",
-              "version": "v19d",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19f.html",
+              "version": "v19f",
               "status": "live",
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "frame": true,
-              "short": "O-3 · O-6",
-              "fold": true
+              "fold": true,
+              "short": "O-3 · O-6"
             },
             {
               "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19d.html",
-              "version": "v19d",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19f.html",
+              "version": "v19f",
               "status": "live",
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "frame": true,
-              "short": "O-9",
-              "fold": true
+              "fold": true,
+              "short": "O-9"
             },
             {
               "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19d.html",
-              "version": "v19d",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19f.html",
+              "version": "v19f",
               "status": "live",
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "frame": true,
-              "short": "O-8",
-              "fold": true
+              "fold": true,
+              "short": "O-8"
             },
             {
               "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19e.html",
-              "version": "v19e",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19f.html",
+              "version": "v19f",
               "status": "live",
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "frame": true,
-              "short": "O-5",
-              "fold": true
+              "fold": true,
+              "short": "O-5"
             },
             {
               "title": "O-3 · O-6 · O-9 · O-8 · O-5",
-              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19d.html",
-              "version": "v19d",
+              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19f.html",
+              "version": "v19f",
               "status": "live",
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "frame": true,
-              "short": "O-3 · O-6 · O-9 · O-8 · O-5",
-              "fold": true
+              "fold": true,
+              "short": "O-3 · O-6 · O-9 · O-8 · O-5"
             },
             {
               "title": "Progress page",
@@ -189,12 +189,62 @@
           "earlier": [
             {
               "title": "Observatory O-5 Wildlife Refuge",
+              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19e.html",
+              "version": "v19e",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-5",
+              "fold": true
+            },
+            {
+              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html",
+              "version": "v19d",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-3 · O-6",
+              "fold": true
+            },
+            {
+              "title": "Observatory O-9 Recursive Waterfalls",
+              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19d.html",
+              "version": "v19d",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-9",
+              "fold": true
+            },
+            {
+              "title": "Observatory O-8 Ring Island Waterfalls",
+              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19d.html",
+              "version": "v19d",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-8",
+              "fold": true
+            },
+            {
+              "title": "Observatory O-5 Wildlife Refuge",
               "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
               "version": "v19d",
               "status": "earlier",
               "date": "2026-12-02",
               "frame": true,
               "short": "O-5"
+            },
+            {
+              "title": "O-3 · O-6 · O-9 · O-8 · O-5",
+              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19d.html",
+              "version": "v19d",
+              "status": "earlier",
+              "date": "2026-12-02",
+              "frame": true,
+              "short": "O-3 · O-6 · O-9 · O-8 · O-5",
+              "fold": true
             },
             {
               "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
@@ -527,8 +577,8 @@
   },
   "newest": {
     "project": "kodamas",
-    "title": "Main Kodamas, kodama pages v19d",
-    "date": "2 Dec 2026",
-    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html"
+    "title": "Main Kodamas, kodama pages v19f",
+    "date": "3 Dec 2026",
+    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19f.html"
   }
 }
