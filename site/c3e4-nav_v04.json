@@ -49,16 +49,27 @@
         "href": "https://laserpirate.github.io/venation/"
       },
       {
-        "title": "Shan shui",
-        "href": "https://laserpirate.github.io/shanshui-av/"
-      },
-      {
-        "title": "Sonar",
-        "href": "https://laserpirate.github.io/sonar/"
-      },
-      {
         "title": "Kontrol (course dashboard)",
         "href": "https://laserpirate.github.io/kontrol/"
+      }
+    ],
+    "groups": [
+      {
+        "heading": "Apps and tools",
+        "items": [
+          {
+            "title": "ShanShui AV",
+            "href": "https://laserpirate.github.io/shanshui-av/"
+          },
+          {
+            "title": "Sonar",
+            "href": "https://laserpirate.github.io/sonar/"
+          },
+          {
+            "title": "Dragonfly Prologue",
+            "href": "https://laserpirate.github.io/dfly/prologue-sp.html"
+          }
+        ]
       }
     ]
   },

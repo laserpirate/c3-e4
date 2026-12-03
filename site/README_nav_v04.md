@@ -1,7 +1,7 @@
 # README_nav_v04 · the C3-E4 menu and rail data
 
 1. `c3e4-nav_v04.json` holds the top menu and every project's rail. The shell pages are generated from it by `00_src/C3-E4_vk_site-build_v04.py` (vena-kodama).
-2. `menu`: the order of the top-bar entries, as keys of `projects`. `more`: the last top-bar group (site pages, then links to other sites).
+2. `menu`: the order of the top-bar entries, as keys of `projects`. `more`: the last top-bar group (site pages, then links to other sites). `more.groups` (v05): named groups of outside links, `[{heading, items: [{title, href}]}]`; each is listed under More and is one card on the home page; its links open in a new tab.
 3. `projects.<key>`: `label` (top bar and rail head), `page` (the project page address), `tree` (where it sits in the Project Tree), `desc` (one plain line on the home card), `image` (home card), `categories`.
 4. `categories[]`: `name` (small heading in the rail), `items[]` (newest first), optional `earlier[]` (folded under "Earlier versions").
 5. Item: `title`, `href` (address from the site root, or a full URL), `version`, `status` (`live`, `earlier` or empty), `date` (yyyy-mm-dd), `frame`.
