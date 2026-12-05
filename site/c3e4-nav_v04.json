@@ -1,595 +1,625 @@
 {
-  "version": "v04",
-  "site": {
-    "title": "C3-E4",
-    "home": "index.html"
-  },
-  "menu": [
-    "kodamas",
-    "venation",
-    "plotstand",
-    "anima"
+ "version": "v04",
+ "site": {
+  "title": "C3-E4",
+  "home": "index.html"
+ },
+ "menu": [
+  "kodamas",
+  "venation",
+  "plotstand",
+  "anima"
+ ],
+ "more": {
+  "label": "More",
+  "pages": [
+   {
+    "title": "Sources and citations",
+    "href": "sources.html"
+   },
+   {
+    "title": "Site map",
+    "href": "sitemap.html"
+   }
   ],
-  "more": {
-    "label": "More",
-    "pages": [
-      {
-        "title": "Sources and citations",
-        "href": "sources.html"
-      },
-      {
-        "title": "Site map",
-        "href": "sitemap.html"
-      }
-    ],
-    "out_heading": "Other sites",
-    "out": [
-      {
-        "title": "Episode 1 site",
-        "href": "https://laserpirate.github.io/dfly/"
-      },
-      {
-        "title": "Episode 2 site",
-        "href": "https://laserpirate.github.io/c3-e2/"
-      },
-      {
-        "title": "Episode 3 site",
-        "href": "https://laserpirate.github.io/c3-e3/"
-      },
-      {
-        "title": "All Kodamas (Kodama index)",
-        "href": "https://laserpirate.github.io/kodamas/"
-      },
-      {
-        "title": "Kodama biomes",
-        "href": "https://laserpirate.github.io/kodama-biomes/"
-      },
-      {
-        "title": "Venation lab",
-        "href": "https://laserpirate.github.io/venation/"
-      },
-      {
-        "title": "Kontrol (course dashboard)",
-        "href": "https://laserpirate.github.io/kontrol/"
-      }
-    ],
-    "groups": [
-      {
-        "heading": "Apps and tools",
-        "items": [
-          {
-            "title": "ShanShui AV",
-            "href": "https://laserpirate.github.io/shanshui-av/"
-          },
-          {
-            "title": "Sonar",
-            "href": "https://laserpirate.github.io/sonar/"
-          },
-          {
-            "title": "Dragonfly Prologue",
-            "href": "https://laserpirate.github.io/dfly/prologue-sp.html"
-          }
-        ]
-      }
+  "out_heading": "Other sites",
+  "out": [
+   {
+    "title": "Episode 1 site",
+    "href": "https://laserpirate.github.io/dfly/"
+   },
+   {
+    "title": "Episode 2 site",
+    "href": "https://laserpirate.github.io/c3-e2/"
+   },
+   {
+    "title": "Episode 3 site",
+    "href": "https://laserpirate.github.io/c3-e3/"
+   },
+   {
+    "title": "All Kodamas (Kodama index)",
+    "href": "https://laserpirate.github.io/kodamas/"
+   },
+   {
+    "title": "Kodama biomes",
+    "href": "https://laserpirate.github.io/kodama-biomes/"
+   },
+   {
+    "title": "Venation lab",
+    "href": "https://laserpirate.github.io/venation/"
+   },
+   {
+    "title": "Kontrol (course dashboard)",
+    "href": "https://laserpirate.github.io/kontrol/"
+   }
+  ],
+  "groups": [
+   {
+    "heading": "Apps and tools",
+    "items": [
+     {
+      "title": "ShanShui AV",
+      "href": "https://laserpirate.github.io/shanshui-av/"
+     },
+     {
+      "title": "Sonar",
+      "href": "https://laserpirate.github.io/sonar/"
+     },
+     {
+      "title": "Dragonfly Prologue",
+      "href": "https://laserpirate.github.io/dfly/prologue-sp.html"
+     }
     ]
-  },
-  "projects": {
-    "kodamas": {
-      "label": "Kodamas",
-      "page": "kodamas/index.html",
-      "tree": "Design · Observatory kodama pages",
-      "desc": "Kodama pages of the main Observatories, the O-7 waterfall demos and the Venation landforms viewer.",
-      "image": "main-kodamas/img/prints_contact-sheet_v03.jpg",
-      "categories": [
-        {
-          "name": "Main Kodamas",
-          "items": [
-            {
-              "title": "Panels, issue 6",
-              "href": "main-kodamas/panels.html",
-              "version": "issue 6",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "short": "Panels, issue 6"
-            },
-            {
-              "title": "Book v02",
-              "href": "main-kodamas/book.html",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "short": "Book v02"
-            },
-            {
-              "title": "Mylar v05",
-              "href": "main-kodamas/mylar.html",
-              "version": "v05",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "short": "Mylar v05"
-            },
-            {
-              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19f.html",
-              "version": "v19f",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "fold": true,
-              "short": "O-3 · O-6"
-            },
-            {
-              "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19f.html",
-              "version": "v19f",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "fold": true,
-              "short": "O-9"
-            },
-            {
-              "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19f.html",
-              "version": "v19f",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "fold": true,
-              "short": "O-8"
-            },
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19f.html",
-              "version": "v19f",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "fold": true,
-              "short": "O-5"
-            },
-            {
-              "title": "O-3 · O-6 · O-9 · O-8 · O-5",
-              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19f.html",
-              "version": "v19f",
-              "status": "live",
-              "date": "2026-12-03",
-              "frame": true,
-              "fold": true,
-              "short": "O-3 · O-6 · O-9 · O-8 · O-5"
-            },
-            {
-              "title": "Progress page",
-              "href": "main-kodamas/index.html",
-              "version": "",
-              "status": "live",
-              "date": "2026-12-02",
-              "frame": true
-            },
-            {
-              "title": "Arch D prints, issue 3 (zip, 42 MB)",
-              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v03-1352/C3-E4_main-kodamas_prints-archD_v03_posted-1352.zip",
-              "version": "v03",
-              "status": "live",
-              "date": "2026-12-02",
-              "frame": false,
-              "short": "Prints, issue 3 (zip)"
-            },
-            {
-              "title": "Arch D prints, issue 2 (zip, 42 MB)",
-              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v02-0323/C3-E4_main-kodamas_prints-archD_v02_posted-0323.zip",
-              "version": "v02",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": false,
-              "short": "Prints, issue 2 (zip)"
-            },
-            {
-              "title": "Arch D prints, issue 1 (zip, 76 MB)",
-              "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v01-0259/C3-E4_main-kodamas_prints-archD_v01_posted-0259.zip",
-              "version": "v01",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": false,
-              "short": "Prints, issue 1 (zip)"
-            }
-          ],
-          "earlier": [
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19e.html",
-              "version": "v19e",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-5",
-              "fold": true
-            },
-            {
-              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html",
-              "version": "v19d",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-3 · O-6",
-              "fold": true
-            },
-            {
-              "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19d.html",
-              "version": "v19d",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-9",
-              "fold": true
-            },
-            {
-              "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19d.html",
-              "version": "v19d",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-8",
-              "fold": true
-            },
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
-              "version": "v19d",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-5"
-            },
-            {
-              "title": "O-3 · O-6 · O-9 · O-8 · O-5",
-              "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19d.html",
-              "version": "v19d",
-              "status": "earlier",
-              "date": "2026-12-02",
-              "frame": true,
-              "short": "O-3 · O-6 · O-9 · O-8 · O-5",
-              "fold": true
-            },
-            {
-              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
-              "version": "v19c",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-3 · O-6"
-            },
-            {
-              "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19c.html",
-              "version": "v19c",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-9"
-            },
-            {
-              "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19c.html",
-              "version": "v19c",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-8"
-            },
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19c.html",
-              "version": "v19c",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-5"
-            },
-            {
-              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19b.html",
-              "version": "v19b",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-3 · O-6"
-            },
-            {
-              "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19b.html",
-              "version": "v19b",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-9"
-            },
-            {
-              "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19b.html",
-              "version": "v19b",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-8"
-            },
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19b.html",
-              "version": "v19b",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-5"
-            },
-            {
-              "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
-              "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19.html",
-              "version": "v19",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-3 · O-6"
-            },
-            {
-              "title": "Observatory O-9 Recursive Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19.html",
-              "version": "v19",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-9"
-            },
-            {
-              "title": "Observatory O-8 Ring Island Waterfalls",
-              "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19.html",
-              "version": "v19",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-8"
-            },
-            {
-              "title": "Observatory O-5 Wildlife Refuge",
-              "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19.html",
-              "version": "v19",
-              "status": "earlier",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-5"
-            }
-          ]
-        },
-        {
-          "name": "O-7 waterfall",
-          "items": [
-            {
-              "title": "O-7a ring islands, trop waterfall",
-              "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_v02.html",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-7a ring islands"
-            },
-            {
-              "title": "O-7b recursive islands, trop waterfall",
-              "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_v02.html",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "O-7b recursive islands"
-            },
-            {
-              "title": "O-7a ring islands, overlook straight",
-              "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_overlook-straight_v01.html",
-              "version": "v01",
-              "status": "earlier",
-              "date": "2026-11-30",
-              "frame": true,
-              "short": "O-7a, overlook straight"
-            },
-            {
-              "title": "O-7b recursive islands, overlook snake",
-              "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_overlook-snake_v01.html",
-              "version": "v01",
-              "status": "earlier",
-              "date": "2026-11-30",
-              "frame": true,
-              "short": "O-7b, overlook snake"
-            },
-            {
-              "title": "O-7 waterfall demo page",
-              "href": "kodama-o7/index.html",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-12-01",
-              "frame": true,
-              "short": "Demo page"
-            }
-          ]
-        },
-        {
-          "name": "Venation landforms",
-          "items": [
-            {
-              "title": "Venation landforms viewer",
-              "href": "venation-landforms/index.html",
-              "version": "v01",
-              "status": "live",
-              "date": "2026-11-25",
-              "frame": false
-            }
-          ]
-        }
-      ]
+   }
+  ]
+ },
+ "projects": {
+  "kodamas": {
+   "label": "Kodamas",
+   "page": "kodamas/index.html",
+   "tree": "Design · Observatory kodama pages",
+   "desc": "Kodama pages of the main Observatories, the O-7 waterfall demos and the Venation landforms viewer.",
+   "image": "main-kodamas/img/prints_contact-sheet_v03.jpg",
+   "categories": [
+    {
+     "name": "Main Kodamas",
+     "items": [
+      {
+       "title": "Panels, issue 8",
+       "href": "main-kodamas/panels.html",
+       "version": "issue 8",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "short": "Panels, issue 8"
+      },
+      {
+       "title": "Book v03",
+       "href": "main-kodamas/book.html",
+       "version": "v03",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "short": "Book v03"
+      },
+      {
+       "title": "Mylar v05",
+       "href": "main-kodamas/mylar.html",
+       "version": "v05",
+       "status": "live",
+       "date": "2026-12-03",
+       "frame": true,
+       "short": "Mylar v05"
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-36 Meander Maze · Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O3-O36-O6-strip_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-3 · O-36 · O-6"
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room",
+       "href": "main-kodamas/C3-E4_kodama_O3-sky-mirror-pond-rain-room_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-3"
+      },
+      {
+       "title": "Observatory O-36 Meander Maze",
+       "href": "main-kodamas/C3-E4_kodama_O36-meander-maze_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-36"
+      },
+      {
+       "title": "Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O6-exuvial-reed-fields_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-6"
+      },
+      {
+       "title": "Observatory O-9 Recursive Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-9"
+      },
+      {
+       "title": "Observatory O-8 Ring Island Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-8"
+      },
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-5"
+      },
+      {
+       "title": "O-3 · O-36 · O-6 · O-9 · O-8 · O-5",
+       "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19g.html",
+       "version": "v19g",
+       "status": "live",
+       "date": "2026-12-05",
+       "frame": true,
+       "fold": true,
+       "short": "O-3 · O-36 · O-6 · O-9 · O-8 · O-5"
+      },
+      {
+       "title": "Progress page",
+       "href": "main-kodamas/index.html",
+       "version": "",
+       "status": "live",
+       "date": "2026-12-02",
+       "frame": true
+      },
+      {
+       "title": "Arch D prints, issue 3 (zip, 42 MB)",
+       "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v03-1352/C3-E4_main-kodamas_prints-archD_v03_posted-1352.zip",
+       "version": "v03",
+       "status": "live",
+       "date": "2026-12-02",
+       "frame": false,
+       "short": "Prints, issue 3 (zip)"
+      },
+      {
+       "title": "Arch D prints, issue 2 (zip, 42 MB)",
+       "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v02-0323/C3-E4_main-kodamas_prints-archD_v02_posted-0323.zip",
+       "version": "v02",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": false,
+       "short": "Prints, issue 2 (zip)"
+      },
+      {
+       "title": "Arch D prints, issue 1 (zip, 76 MB)",
+       "href": "https://github.com/laserpirate/c3-e4/releases/download/main-kodamas-prints-v01-0259/C3-E4_main-kodamas_prints-archD_v01_posted-0259.zip",
+       "version": "v01",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": false,
+       "short": "Prints, issue 1 (zip)"
+      }
+     ],
+     "earlier": [
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19e.html",
+       "version": "v19e",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-5",
+       "fold": true
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19d.html",
+       "version": "v19d",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-3 · O-6",
+       "fold": true
+      },
+      {
+       "title": "Observatory O-9 Recursive Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19d.html",
+       "version": "v19d",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-9",
+       "fold": true
+      },
+      {
+       "title": "Observatory O-8 Ring Island Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19d.html",
+       "version": "v19d",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-8",
+       "fold": true
+      },
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19d.html",
+       "version": "v19d",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-5"
+      },
+      {
+       "title": "O-3 · O-6 · O-9 · O-8 · O-5",
+       "href": "main-kodamas/C3-E4_kodama_main-kodamas-site_v19d.html",
+       "version": "v19d",
+       "status": "earlier",
+       "date": "2026-12-02",
+       "frame": true,
+       "short": "O-3 · O-6 · O-9 · O-8 · O-5",
+       "fold": true
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19c.html",
+       "version": "v19c",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-3 · O-6"
+      },
+      {
+       "title": "Observatory O-9 Recursive Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19c.html",
+       "version": "v19c",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-9"
+      },
+      {
+       "title": "Observatory O-8 Ring Island Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19c.html",
+       "version": "v19c",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-8"
+      },
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19c.html",
+       "version": "v19c",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-5"
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19b.html",
+       "version": "v19b",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-3 · O-6"
+      },
+      {
+       "title": "Observatory O-9 Recursive Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19b.html",
+       "version": "v19b",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-9"
+      },
+      {
+       "title": "Observatory O-8 Ring Island Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19b.html",
+       "version": "v19b",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-8"
+      },
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19b.html",
+       "version": "v19b",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-5"
+      },
+      {
+       "title": "Observatory O-3 Sky Mirror Pond & Rain Room · Observatory O-6 Exuvial Reed Fields",
+       "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19.html",
+       "version": "v19",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-3 · O-6"
+      },
+      {
+       "title": "Observatory O-9 Recursive Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O9-recursive-islands_v19.html",
+       "version": "v19",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-9"
+      },
+      {
+       "title": "Observatory O-8 Ring Island Waterfalls",
+       "href": "main-kodamas/C3-E4_kodama_O8-ring-islands_v19.html",
+       "version": "v19",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-8"
+      },
+      {
+       "title": "Observatory O-5 Wildlife Refuge",
+       "href": "main-kodamas/C3-E4_kodama_O5-wildlife-refuge_v19.html",
+       "version": "v19",
+       "status": "earlier",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-5"
+      }
+     ]
     },
-    "venation": {
-      "label": "Venation",
-      "page": "venation/index.html",
-      "tree": "Design · Venation landforms tool",
-      "desc": "The Venation landforms viewer: venation textures on the ground of eight Observatory pages.",
-      "image": "img/c3e4-card_venation_v04.jpg",
-      "categories": [
-        {
-          "name": "Venation landforms",
-          "items": [
-            {
-              "title": "Venation landforms viewer",
-              "href": "venation-landforms/index.html",
-              "version": "v01",
-              "status": "live",
-              "date": "2026-11-25",
-              "frame": false
-            }
-          ]
-        },
-        {
-          "name": "Other sites",
-          "items": [
-            {
-              "title": "Venation lab",
-              "href": "https://laserpirate.github.io/venation/",
-              "version": "",
-              "status": "",
-              "date": "",
-              "frame": false
-            }
-          ]
-        }
-      ]
+    {
+     "name": "O-7 waterfall",
+     "items": [
+      {
+       "title": "O-7a ring islands, trop waterfall",
+       "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_v02.html",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-7a ring islands"
+      },
+      {
+       "title": "O-7b recursive islands, trop waterfall",
+       "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_v02.html",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "O-7b recursive islands"
+      },
+      {
+       "title": "O-7a ring islands, overlook straight",
+       "href": "kodama-o7/O-7a_ring-islands_trop-waterfall_overlook-straight_v01.html",
+       "version": "v01",
+       "status": "earlier",
+       "date": "2026-11-30",
+       "frame": true,
+       "short": "O-7a, overlook straight"
+      },
+      {
+       "title": "O-7b recursive islands, overlook snake",
+       "href": "kodama-o7/O-7b_recursive-islands_trop-waterfall_overlook-snake_v01.html",
+       "version": "v01",
+       "status": "earlier",
+       "date": "2026-11-30",
+       "frame": true,
+       "short": "O-7b, overlook snake"
+      },
+      {
+       "title": "O-7 waterfall demo page",
+       "href": "kodama-o7/index.html",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-12-01",
+       "frame": true,
+       "short": "Demo page"
+      }
+     ]
     },
-    "plotstand": {
-      "label": "PlotStand",
-      "page": "plotstand/index.html",
-      "tree": "Fabrication · Plot stands",
-      "desc": "Plot stands A, B-trio and C-trio-LED: bed pairings cheat sheets, plates, parts and set contact sheets.",
-      "image": "plotstand/img/pStand_bed-pairings_cheat-sheet_v03.png",
-      "categories": [
-        {
-          "name": "Cheat sheets",
-          "items": [
-            {
-              "title": "Bed pairings",
-              "href": "plotstand/index.html#cheat",
-              "version": "",
-              "status": "",
-              "date": "2026-11-30",
-              "frame": false
-            }
-          ]
-        },
-        {
-          "name": "Plates and parts",
-          "items": [
-            {
-              "title": "Plates",
-              "href": "plotstand/index.html#plates",
-              "version": "",
-              "status": "",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "Parts",
-              "href": "plotstand/index.html#parts",
-              "version": "",
-              "status": "",
-              "date": "2026-11-30",
-              "frame": false
-            }
-          ]
-        },
-        {
-          "name": "Sets",
-          "items": [
-            {
-              "title": "pStand-C-trio-LED sets",
-              "href": "plotstand/index.html#sets-c",
-              "version": "v03",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "pStand-B-trio sets",
-              "href": "plotstand/index.html#sets-b",
-              "version": "v09",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "pStand-A sets",
-              "href": "plotstand/index.html#sets-a",
-              "version": "v06",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            }
-          ]
-        }
-      ]
-    },
-    "anima": {
-      "label": "Anima",
-      "page": "anima/index.html",
-      "tree": "Media · Animation",
-      "desc": "Powers of Two rough cut v02: the cut, 31 shot clips in film order and contact sheets.",
-      "image": "anima/posters/S01-1-nashua.jpg",
-      "categories": [
-        {
-          "name": "Powers of Two",
-          "items": [
-            {
-              "title": "Rough cut",
-              "href": "anima/index.html#rough-cut",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "Shots, film order",
-              "href": "anima/index.html#shots",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "Contact sheets",
-              "href": "anima/index.html#sheets",
-              "version": "v02",
-              "status": "live",
-              "date": "2026-11-30",
-              "frame": false
-            },
-            {
-              "title": "Legend",
-              "href": "anima/index.html#legend",
-              "version": "",
-              "status": "",
-              "date": "2026-11-30",
-              "frame": false
-            }
-          ]
-        }
-      ]
+    {
+     "name": "Venation landforms",
+     "items": [
+      {
+       "title": "Venation landforms viewer",
+       "href": "venation-landforms/index.html",
+       "version": "v01",
+       "status": "live",
+       "date": "2026-11-25",
+       "frame": false
+      }
+     ]
     }
+   ]
   },
-  "newest": {
-    "project": "kodamas",
-    "title": "Main Kodamas, kodama pages v19f",
-    "date": "3 Dec 2026",
-    "href": "main-kodamas/C3-E4_kodama_O3-O6-sky-mirrors-reed-fields_v19f.html"
+  "venation": {
+   "label": "Venation",
+   "page": "venation/index.html",
+   "tree": "Design · Venation landforms tool",
+   "desc": "The Venation landforms viewer: venation textures on the ground of eight Observatory pages.",
+   "image": "img/c3e4-card_venation_v04.jpg",
+   "categories": [
+    {
+     "name": "Venation landforms",
+     "items": [
+      {
+       "title": "Venation landforms viewer",
+       "href": "venation-landforms/index.html",
+       "version": "v01",
+       "status": "live",
+       "date": "2026-11-25",
+       "frame": false
+      }
+     ]
+    },
+    {
+     "name": "Other sites",
+     "items": [
+      {
+       "title": "Venation lab",
+       "href": "https://laserpirate.github.io/venation/",
+       "version": "",
+       "status": "",
+       "date": "",
+       "frame": false
+      }
+     ]
+    }
+   ]
+  },
+  "plotstand": {
+   "label": "PlotStand",
+   "page": "plotstand/index.html",
+   "tree": "Fabrication · Plot stands",
+   "desc": "Plot stands A, B-trio and C-trio-LED: bed pairings cheat sheets, plates, parts and set contact sheets.",
+   "image": "plotstand/img/pStand_bed-pairings_cheat-sheet_v03.png",
+   "categories": [
+    {
+     "name": "Cheat sheets",
+     "items": [
+      {
+       "title": "Bed pairings",
+       "href": "plotstand/index.html#cheat",
+       "version": "",
+       "status": "",
+       "date": "2026-11-30",
+       "frame": false
+      }
+     ]
+    },
+    {
+     "name": "Plates and parts",
+     "items": [
+      {
+       "title": "Plates",
+       "href": "plotstand/index.html#plates",
+       "version": "",
+       "status": "",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "Parts",
+       "href": "plotstand/index.html#parts",
+       "version": "",
+       "status": "",
+       "date": "2026-11-30",
+       "frame": false
+      }
+     ]
+    },
+    {
+     "name": "Sets",
+     "items": [
+      {
+       "title": "pStand-C-trio-LED sets",
+       "href": "plotstand/index.html#sets-c",
+       "version": "v03",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "pStand-B-trio sets",
+       "href": "plotstand/index.html#sets-b",
+       "version": "v09",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "pStand-A sets",
+       "href": "plotstand/index.html#sets-a",
+       "version": "v06",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      }
+     ]
+    }
+   ]
+  },
+  "anima": {
+   "label": "Anima",
+   "page": "anima/index.html",
+   "tree": "Media · Animation",
+   "desc": "Powers of Two rough cut v02: the cut, 31 shot clips in film order and contact sheets.",
+   "image": "anima/posters/S01-1-nashua.jpg",
+   "categories": [
+    {
+     "name": "Powers of Two",
+     "items": [
+      {
+       "title": "Rough cut",
+       "href": "anima/index.html#rough-cut",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "Shots, film order",
+       "href": "anima/index.html#shots",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "Contact sheets",
+       "href": "anima/index.html#sheets",
+       "version": "v02",
+       "status": "live",
+       "date": "2026-11-30",
+       "frame": false
+      },
+      {
+       "title": "Legend",
+       "href": "anima/index.html#legend",
+       "version": "",
+       "status": "",
+       "date": "2026-11-30",
+       "frame": false
+      }
+     ]
+    }
+   ]
   }
+ },
+ "newest": {
+  "project": "kodamas",
+  "title": "Main Kodamas, kodama pages v19g",
+  "date": "5 Dec 2026",
+  "href": "main-kodamas/C3-E4_kodama_O3-O36-O6-strip_v19g.html"
+ }
 }
