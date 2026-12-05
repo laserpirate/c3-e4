@@ -258,7 +258,7 @@ K.exStep=function(raw){if(exAnim){exAnim.t=Math.min(1,exAnim.t+Math.min(raw,0.25
 exEl.addEventListener('input',()=>{exAnim=null;setEx(parseFloat(exEl.value));urlSoon();});
 bEX.addEventListener('click',togEx);
 function exK(a){const q=qn('exk',0);return q>0?clamp(q,0.45,1.2):clamp(1.05-0.5625*(a-1),0.6,1.05);}
-function spFor(a){const pw=PL.x1-PL.x0,ph=PL.z1-PL.z0;SP=exK(a)*(0.5*pw+0.866*ph)*0.5774*(K.spK||1);}   /* v14: TRIO packs its three plates closer */
+function spFor(a){const pw=PL.x1-PL.x0,ph=PL.z1-PL.z0;SP=exK(a)*(0.5*pw+0.866*ph)*0.5774*(K.spK||1)*((window.KD&&KD.exK)||1);}   /* v19g: KD.exK packs the plates of a large window closer */   /* v14: TRIO packs its three plates closer */
 function exAdjust(a,f,tg){spFor(a);const pw=PL.x1-PL.x0,ph=PL.z1-PL.z0,ca=Math.abs(Math.cos(S.az)),sa=Math.abs(Math.sin(S.az)),e=S.ex;
   tg.x+=((PL.x0+PL.x1)/2-f.tgt.x)*e;tg.z+=((PL.z0+PL.z1)/2-f.tgt.z)*e;tg.y+=1.5*SP*e;
   const stack=(LAYERS.length-1)*SP*e*Math.cos(S.el)+(pw*sa+ph*ca)*Math.sin(S.el)+60,wid=(pw*ca+ph*sa)*1.9;

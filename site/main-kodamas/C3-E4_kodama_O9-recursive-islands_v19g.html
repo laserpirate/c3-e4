@@ -459,7 +459,7 @@ function applyFade(){const fe=ss(0,0.5,S.t),fs_=ss(0.5,1,S.t);const mem=S.hi>=0?
   ghost.visible=S.ghost&&S.t>0&&!SEC();}
 
 /* ---------- camera ---------- */
-function fit(view,a){if(view==='plan')return {tgt:wv(Fc[0],Fc[1],ZR),hh:Math.max(Fh/2,Fw/2/a)};
+function fit(view,a){if(view==='plan')return {tgt:wv(Fc[0],Fc[1],ZR),hh:Math.max(Fh/2,Fw/2/a)*(KD.planPad||1)};   /* v19g: KD.planPad keeps the plan clear of the title and the Places strip */
   if(view==='axon'){const hw=Math.max(Fw/2*1.08,Fh/2*1.08*a*0.62);return {tgt:wv(Fc[0],Fc[1],ZR),hh:hw/a};}
   return {tgt:wv(CUT.mid[0],CUT.mid[1],CUT.zmid),hh:CUT.len/2*1.14/a,dir:CUT.n};}
 function onCam(){const sec=SEC();if(sec){const m=wv(CUT.mid[0],CUT.mid[1],ZR);secPlane.setFromNormalAndCoplanarPoint(CUT.n,m);secPlane.constant+=2.0;GU.uClip.value.set(CUT.n.x,CUT.n.y,CUT.n.z,secPlane.constant);}
