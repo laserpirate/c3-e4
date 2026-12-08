@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex"><title>Overstory-AV setup</title>
+<style>@font-face{font-family:"IBM Plex Mono";src:url(../fonts/ibm-plex-mono-400.woff2) format("woff2")}@font-face{font-family:"IBM Plex Mono";font-weight:700;src:url(../fonts/ibm-plex-mono-700.woff2) format("woff2")}
+body{margin:0;padding:24px 16px;background:#07090e;color:#fff;font-family:"IBM Plex Mono",monospace;font-size:16px;line-height:1.45}main{max-width:1100px;margin:0 auto}
+h1{font-size:1.5rem}h2{font-size:1.25rem;margin-top:28px}a{color:#9fc8f0}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}td{border-bottom:1px solid #2c3150;padding:6px 14px 6px 0;vertical-align:top}
+tr:first-child td{font-weight:700}code{background:#171b28;padding:0 4px}</style></head>
+<body><main><h1>C3-E4 Overstory-AV · setup at the table · v01</h1>
+<p>Kodak Luma 75 (640 x 360, 75 lm, throw ratio 2.2:1, manual focus, no zoom, no keystone, HDMI), lens straight down over the disc. Tool: <a href='index.html'>Overstory-AV</a> (one file; saved to disk it also works with no network).</p>
+<h2>Lens height (lens to the disc&#x27;s rim, image with 5 % margin)</h2>
+<table><tr><td>layout</td><td>image width</td><td>lens height</td><td>pitch</td></tr><tr><td>one disc, 241.3 mm (9.5 in)</td><td>450 mm</td><td><b>0.99 m (3 ft 3 in)</b></td><td>0.70 mm/px</td></tr><tr><td>pair, 2 x 241.3 mm, 20 mm apart</td><td>528 mm</td><td><b>1.16 m (3 ft 10 in)</b></td><td>0.82 mm/px</td></tr><tr><td>one disc, 254 mm (10 in)</td><td>474 mm</td><td><b>1.04 m (3 ft 5 in)</b></td><td>0.74 mm/px</td></tr><tr><td>pair, 2 x 254 mm, 20 mm apart</td><td>554 mm</td><td><b>1.22 m (4 ft 0 in)</b></td><td>0.87 mm/px</td></tr></table>
+<p>Type the measured lens height into the control screen (lens height above the rim): the height correction uses it. Several discs at once beyond the pair: not built (75 lumens will not light it).</p>
+<h2>Five steps at the table</h2>
+<p>1. <b>Extend the display</b>: laptop to projector by HDMI, Windows <code>Win+P</code> Extend. Open the tool on the laptop (control screen).</p>
+<p>2. <b>Pop out</b>: <code>pop out projector</code>; drag the window onto the projector display and click in it.</p>
+<p>3. <b><code>f</code></b> in the projector window: full screen. Focus the lens ring on the rim.</p>
+<p>4. <b><code>c</code>, four marks</b>: pick the disc profile; drag the four handles onto the N, E, S, W rim crosses (<code>tab</code> next handle, arrows 1 px, shift + arrow 0.1 px). The readout gives the fit residual in mm: under 2 mm, go on; over 2 mm, re-check the handles. <code>c</code> again to leave.</p>
+<p>5. <b><code>s</code></b>: saves <code>C3-E4_overstory-av_calib_&lt;profile&gt;_&lt;setup&gt;_v01.json</code> (download; keep the file) and the browser keeps it for that disc.</p>
+<h2>Tripod nudged</h2>
+<p>Press <code>c</code>: the saved handles come back. Drag only the handles that moved off their crosses, check the residual, <code>s</code> again. A swapped disc under a fixed projector: pick its profile; its own saved handles reload. A lost browser: <code>load JSON</code> or drop the file on the control screen.</p>
+<h2>Which profile for which disc</h2>
+<table><tr><td>disc on the table</td><td>profile</td><td>scale</td><td>caps tag</td></tr><tr><td>C3-E4_site-existing_1-5000_v06</td><td><code>site-existing</code></td><td>1:5000, VE 4x</td><td>S</td></tr><tr><td>C3-E4_site-proposed_1-5000_v06</td><td><code>site-proposed</code></td><td>1:5000, VE 4x</td><td>P</td></tr><tr><td>C3-E4_O3-O36-O6_1-1250_v06</td><td><code>O3-O36-O6</code></td><td>1:1250, VE 3x</td><td>D3</td></tr><tr><td>C3-E4_O8-O5_1-1250_v06</td><td><code>O8-O5</code></td><td>1:1250, VE 3x</td><td>D4</td></tr><tr><td>C3-E4_O3-O36-O6-O9_1-1750_v06</td><td><code>O3-O36-O6-O9</code></td><td>1:1750, VE 3x</td><td>D5</td></tr><tr><td>a CNC disc (type its size in the CNC form)</td><td><code>cnc</code></td><td>typed</td><td></td></tr></table>
+<p>Caps on the disc: tick <code>caps on</code> (<code>Q</code>). River insert in the disc: tick <code>river insert in</code> (<code>N</code>). Height correction stays on (<code>H</code>). A 100 % reprint: print factor 1.00. Before and after on site-existing: <code>M</code> (proposed Observatories, pairs with the S caps). Pair layout: <code>w</code>, then four handles per disc (<code>tab</code> runs through all eight).</p><p><a href="index.html">Overstory-AV</a> · <a href="../index.html">C3-E4 home</a></p></main></body></html>
