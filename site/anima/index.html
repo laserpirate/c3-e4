@@ -50,7 +50,7 @@ th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertic
 th{color:var(--mute);font-weight:500}
 td.id{white-space:nowrap;color:var(--ink)}
 ul.out{font:16px/1.5 var(--mono);padding-left:18px}
-.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}.clip{border:1px solid var(--line);background:var(--panel);padding:8px;min-width:0}.clip .pp{display:flex;gap:8px;align-items:flex-end}.clip .pp a{display:block;min-width:0}.clip .pp a.v{flex:0 0 32%}.clip .pp a.h{flex:1 1 auto}.clip .pp img{display:block;width:100%;height:auto;background:#000}.clip ul{list-style:none;margin:8px 0 0;padding:0;font:16px/1.5 var(--mono)}.clip li span{color:var(--mute)}
+.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}.clip{border:1px solid var(--line);background:var(--panel);padding:8px;min-width:0}.clip .pp{display:grid;grid-template-columns:minmax(0,32fr) minmax(0,68fr);gap:8px;align-items:end}.clip .pp a{display:block;min-width:0}.clip .pp img{display:block;width:100%;max-width:100%;height:auto;background:#000}.clip ul{list-style:none;margin:8px 0 0;padding:0;font:16px/1.5 var(--mono)}.clip li span{color:var(--mute)}
 .sheets2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 </style>
 <!-- c4 head start -->
